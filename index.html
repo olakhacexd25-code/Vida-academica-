@@ -1,0 +1,1664 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=6f78b2c2-def6-452d-900a-b34e45d02ec2
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=6f78b2c2-def6-452d-900a-b34e45d02ec2
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=6f78b2c2-def6-452d-900a-b34e45d02ec2
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=6f78b2c2-def6-452d-900a-b34e45d02ec2
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=6f78b2c2-def6-452d-900a-b34e45d02ec2
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vida Académica — UNAD</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Source+Serif+4:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --azul: #0057A8;
+    --azul-oscuro: #003F7A;
+    --azul-noche: #0D1B2A;
+    --naranja: #F4830A;
+    --naranja-oscuro: #b35e00;
+    --amarillo: #FFB84D;
+    --blanco: #FFFFFF;
+    --gris-claro: #F4F6F9;
+    --gris-texto: #4A5568;
+    --gris-borde: #E2E8F0;
+    --radius: 14px;
+    --radius-sm: 8px;
+    --shadow: 0 4px 24px rgba(0,87,168,0.10);
+    --shadow-hover: 0 8px 32px rgba(0,87,168,0.18);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--azul-noche);
+    background: var(--blanco);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(13,27,42,0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 5%;
+    height: 64px;
+  }
+
+  .nav-logo {
+    display: flex; align-items: center; gap: 12px;
+    text-decoration: none;
+  }
+
+  .nav-logo-badge {
+    width: 36px; height: 36px;
+    background: var(--azul);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: 900; color: white;
+    letter-spacing: -1px;
+  }
+
+  .nav-logo-text {
+    display: flex; flex-direction: column; line-height: 1.1;
+  }
+
+  .nav-logo-top {
+    font-size: 10px; font-weight: 600; color: var(--amarillo);
+    letter-spacing: 2px; text-transform: uppercase;
+  }
+
+  .nav-logo-bottom {
+    font-size: 14px; font-weight: 700; color: white;
+  }
+
+  .nav-links {
+    display: flex; gap: 32px; list-style: none;
+  }
+
+  .nav-links a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    font-size: 13px; font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--amarillo); }
+
+  .nav-cta {
+    background: var(--naranja);
+    color: white !important;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: 700 !important;
+    transition: background 0.2s !important;
+  }
+
+  .nav-cta:hover { background: var(--naranja-oscuro) !important; color: white !important; }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    background: var(--azul-noche);
+    position: relative;
+    display: flex; align-items: center;
+    overflow: hidden;
+    padding-top: 64px;
+  }
+
+  .hero-bg-shapes {
+    position: absolute; inset: 0; pointer-events: none;
+  }
+
+  .hero-bg-shapes::before {
+    content: '';
+    position: absolute;
+    width: 600px; height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(0,87,168,0.35) 0%, transparent 70%);
+    top: -150px; right: -100px;
+  }
+
+  .hero-bg-shapes::after {
+    content: '';
+    position: absolute;
+    width: 400px; height: 400px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(244,131,10,0.2) 0%, transparent 70%);
+    bottom: -100px; left: 10%;
+  }
+
+  .hero-grid {
+    position: absolute; inset: 0; pointer-events: none;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  .hero-content {
+    position: relative; z-index: 2;
+    max-width: 1200px; margin: 0 auto; padding: 60px 5%;
+    display: flex; flex-direction: column; gap: 48px;
+  }
+
+  .hero-top {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+  }
+
+  .hero-bottom-cards {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+    animation: fadeUp 0.6s 0.5s ease both;
+  }
+
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(244,131,10,0.15);
+    border: 1px solid rgba(244,131,10,0.3);
+    color: var(--amarillo);
+    font-size: 11px; font-weight: 700;
+    letter-spacing: 2px; text-transform: uppercase;
+    padding: 6px 14px; border-radius: 20px;
+    margin-bottom: 24px;
+    animation: fadeUp 0.6s ease both;
+  }
+
+  .hero-eyebrow::before {
+    content: ''; width: 6px; height: 6px;
+    background: var(--naranja); border-radius: 50%;
+  }
+
+  .hero-title {
+    font-size: clamp(36px, 5vw, 58px);
+    font-weight: 900;
+    line-height: 1.05;
+    color: white;
+    margin-bottom: 20px;
+    animation: fadeUp 0.6s 0.1s ease both;
+  }
+
+  .hero-title span { color: var(--amarillo); }
+
+  .hero-desc {
+    font-family: 'Source Serif 4', serif;
+    font-size: 17px; font-weight: 300;
+    color: rgba(255,255,255,0.65);
+    line-height: 1.8;
+    margin-bottom: 36px;
+    animation: fadeUp 0.6s 0.2s ease both;
+  }
+
+  .hero-actions {
+    display: flex; gap: 14px; flex-wrap: wrap;
+    animation: fadeUp 0.6s 0.3s ease both;
+  }
+
+  .btn-primary {
+    background: var(--naranja);
+    color: white; font-weight: 700; font-size: 14px;
+    padding: 14px 28px; border-radius: 30px;
+    text-decoration: none; border: none; cursor: pointer;
+    transition: all 0.2s; display: inline-block;
+  }
+
+  .btn-primary:hover { background: var(--naranja-oscuro); transform: translateY(-2px); }
+
+  .btn-outline {
+    background: transparent;
+    color: white; font-weight: 600; font-size: 14px;
+    padding: 13px 28px; border-radius: 30px;
+    text-decoration: none; border: 1.5px solid rgba(255,255,255,0.25);
+    transition: all 0.2s; display: inline-block;
+  }
+
+  .btn-outline:hover { border-color: white; }
+
+  .hero-stats {
+    display: grid; grid-template-columns: repeat(3,1fr); gap: 16px;
+    animation: fadeUp 0.6s 0.4s ease both;
+  }
+
+  .hero-stat {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: var(--radius);
+    padding: 20px 16px; text-align: center;
+  }
+
+  .hero-stat-num {
+    font-size: 28px; font-weight: 900; color: var(--amarillo);
+    display: block; margin-bottom: 4px;
+  }
+
+  .hero-stat-label {
+    font-size: 11px; color: rgba(255,255,255,0.55);
+    font-weight: 600; letter-spacing: 0.5px;
+  }
+
+  /* ── SECTIONS COMUNES ── */
+  section { padding: 90px 5%; }
+
+  .section-inner { max-width: 1200px; margin: 0 auto; }
+
+  .section-header { text-align: center; margin-bottom: 56px; }
+
+  .section-tag {
+    display: inline-block;
+    background: rgba(0,87,168,0.08);
+    color: var(--azul);
+    font-size: 11px; font-weight: 700;
+    letter-spacing: 2px; text-transform: uppercase;
+    padding: 5px 14px; border-radius: 20px;
+    margin-bottom: 16px;
+  }
+
+  .section-title {
+    font-size: clamp(26px, 3.5vw, 38px);
+    font-weight: 800; line-height: 1.15;
+    color: var(--azul-noche);
+    margin-bottom: 14px;
+  }
+
+  .section-title span { color: var(--azul); }
+
+  .section-sub {
+    font-family: 'Source Serif 4', serif;
+    font-size: 16px; color: var(--gris-texto);
+    max-width: 560px; margin: 0 auto; line-height: 1.7;
+  }
+
+  /* ── NOTICIAS ── */
+  #noticias { background: var(--gris-claro); }
+
+  .news-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 20px;
+  }
+
+  .news-card {
+    background: white;
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--gris-borde);
+    transition: all 0.25s;
+    text-decoration: none;
+    display: block;
+    color: inherit;
+  }
+
+  .news-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+  }
+
+  .news-img {
+    height: 180px;
+    display: flex; align-items: flex-end;
+    padding: 16px;
+    position: relative;
+  }
+
+  .news-img-featured { height: 260px; }
+
+  .news-tag-pill {
+    font-size: 10px; font-weight: 700;
+    letter-spacing: 1px; text-transform: uppercase;
+    padding: 4px 10px; border-radius: 12px;
+    color: white; background: var(--naranja);
+  }
+
+  .news-body { padding: 20px; }
+
+  .news-title {
+    font-size: 16px; font-weight: 700;
+    line-height: 1.4; margin-bottom: 10px;
+    color: var(--azul-noche);
+  }
+
+  .news-card:nth-child(2) .news-title,
+  .news-card:nth-child(3) .news-title { font-size: 14px; }
+
+  .news-meta {
+    font-size: 12px; color: var(--gris-texto);
+    display: flex; align-items: center; gap: 8px;
+  }
+
+  .news-meta::before { content: ''; width: 4px; height: 4px; background: var(--naranja); border-radius: 50%; }
+
+  /* ── SERVICIOS ── */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .service-card {
+    border-radius: var(--radius);
+    padding: 32px 28px;
+    border: 1px solid var(--gris-borde);
+    background: white;
+    transition: all 0.25s;
+    position: relative; overflow: hidden;
+  }
+
+  .service-card::before {
+    content: '';
+    position: absolute; bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--azul), var(--naranja));
+    transform: scaleX(0);
+    transition: transform 0.3s;
+    transform-origin: left;
+  }
+
+  .service-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+  .service-card:hover::before { transform: scaleX(1); }
+
+  .service-icon {
+    width: 52px; height: 52px;
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .service-card:nth-child(1) .service-icon { background: rgba(0,87,168,0.1); }
+  .service-card:nth-child(2) .service-icon { background: rgba(244,131,10,0.1); }
+  .service-card:nth-child(3) .service-icon { background: rgba(10,124,92,0.1); }
+  .service-card:nth-child(4) .service-icon { background: rgba(255,184,77,0.15); }
+  .service-card:nth-child(5) .service-icon { background: rgba(0,87,168,0.1); }
+  .service-card:nth-child(6) .service-icon { background: rgba(244,131,10,0.1); }
+
+  .service-title {
+    font-size: 17px; font-weight: 700;
+    margin-bottom: 10px; color: var(--azul-noche);
+  }
+
+  .service-desc {
+    font-size: 14px; color: var(--gris-texto); line-height: 1.65;
+    margin-bottom: 18px;
+  }
+
+  .service-link {
+    font-size: 13px; font-weight: 700;
+    color: var(--azul); text-decoration: none;
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+
+  .service-link:hover { color: var(--naranja); }
+
+  /* ── CALENDARIO ── */
+  #calendario { background: var(--azul-noche); }
+  #calendario .section-tag { background: rgba(255,184,77,0.15); color: var(--amarillo); }
+  #calendario .section-title { color: white; }
+  #calendario .section-title span { color: var(--amarillo); }
+  #calendario .section-sub { color: rgba(255,255,255,0.55); }
+
+  .calendar-grid {
+    display: grid; grid-template-columns: repeat(4,1fr); gap: 16px;
+  }
+
+  .cal-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: var(--radius);
+    padding: 24px 20px;
+    transition: all 0.25s;
+  }
+
+  .cal-card:hover {
+    background: rgba(255,255,255,0.09);
+    border-color: rgba(255,184,77,0.3);
+    transform: translateY(-3px);
+  }
+
+  .cal-date {
+    font-size: 12px; font-weight: 700;
+    color: var(--amarillo);
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+  }
+
+  .cal-event {
+    font-size: 15px; font-weight: 700;
+    color: white; line-height: 1.35;
+    margin-bottom: 8px;
+  }
+
+  .cal-type {
+    font-size: 11px; font-weight: 600;
+    padding: 3px 10px; border-radius: 10px;
+    display: inline-block;
+  }
+
+  .type-convocatoria { background: rgba(244,131,10,0.2); color: var(--amarillo); }
+  .type-inscripcion { background: rgba(0,87,168,0.3); color: #90caf9; }
+  .type-grado { background: rgba(10,124,92,0.3); color: #80cbc4; }
+  .type-matricula { background: rgba(255,184,77,0.2); color: var(--amarillo); }
+
+  /* ── EGRESADOS ── */
+  .testimonials-grid {
+    display: grid; grid-template-columns: repeat(3,1fr); gap: 24px;
+  }
+
+  .testimonial-card {
+    background: white;
+    border-radius: var(--radius);
+    padding: 28px;
+    border: 1px solid var(--gris-borde);
+    position: relative;
+  }
+
+  .testimonial-card::before {
+    content: '"';
+    position: absolute; top: 16px; right: 20px;
+    font-size: 72px; font-family: 'Source Serif 4', serif;
+    color: rgba(0,87,168,0.08); line-height: 1;
+  }
+
+  .testimonial-text {
+    font-family: 'Source Serif 4', serif;
+    font-size: 15px; font-style: italic;
+    color: var(--gris-texto); line-height: 1.75;
+    margin-bottom: 20px;
+  }
+
+  .testimonial-author {
+    display: flex; align-items: center; gap: 12px;
+  }
+
+  .author-avatar {
+    width: 44px; height: 44px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px; font-weight: 800; color: white;
+    flex-shrink: 0;
+  }
+
+  .author-info .name { font-size: 14px; font-weight: 700; color: var(--azul-noche); }
+  .author-info .program { font-size: 12px; color: var(--gris-texto); }
+
+  /* ── CONTACTO ── */
+  #contacto { background: var(--gris-claro); }
+
+  .contact-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start;
+  }
+
+  .contact-info h3 {
+    font-size: 22px; font-weight: 800; margin-bottom: 16px; color: var(--azul-noche);
+  }
+
+  .contact-info p {
+    font-size: 15px; color: var(--gris-texto); line-height: 1.7; margin-bottom: 28px;
+  }
+
+  .contact-items { display: flex; flex-direction: column; gap: 14px; }
+
+  .contact-item {
+    display: flex; align-items: center; gap: 14px;
+    background: white; border-radius: var(--radius-sm);
+    padding: 14px 16px; border: 1px solid var(--gris-borde);
+  }
+
+  .contact-item-icon {
+    width: 38px; height: 38px; border-radius: 10px;
+    background: rgba(0,87,168,0.08);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px; flex-shrink: 0;
+  }
+
+  .contact-item-text .label {
+    font-size: 11px; font-weight: 700; color: var(--gris-texto);
+    letter-spacing: 0.5px; text-transform: uppercase;
+  }
+
+  .contact-item-text .value {
+    font-size: 14px; font-weight: 600; color: var(--azul-noche);
+  }
+
+  .contact-form {
+    background: white; border-radius: var(--radius);
+    padding: 32px; border: 1px solid var(--gris-borde);
+  }
+
+  .form-title {
+    font-size: 18px; font-weight: 800; margin-bottom: 24px; color: var(--azul-noche);
+  }
+
+  .form-group { margin-bottom: 16px; }
+
+  .form-group label {
+    display: block; font-size: 12px; font-weight: 700;
+    color: var(--gris-texto); margin-bottom: 6px; letter-spacing: 0.5px;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%; padding: 11px 14px;
+    border: 1.5px solid var(--gris-borde);
+    border-radius: var(--radius-sm);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px; color: var(--azul-noche);
+    outline: none; transition: border-color 0.2s;
+    background: var(--gris-claro);
+  }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus { border-color: var(--azul); background: white; }
+
+  .form-group textarea { height: 100px; resize: vertical; }
+
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+  .btn-form {
+    width: 100%; padding: 14px;
+    background: var(--azul); color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px; font-weight: 700;
+    border: none; border-radius: 30px; cursor: pointer;
+    transition: all 0.2s; margin-top: 8px;
+  }
+
+  .btn-form:hover { background: var(--azul-oscuro); transform: translateY(-1px); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--azul-noche);
+    color: rgba(255,255,255,0.55);
+    padding: 56px 5% 28px;
+  }
+
+  .footer-grid {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px;
+    margin-bottom: 40px;
+  }
+
+  .footer-brand p {
+    font-size: 13px; line-height: 1.7; margin-top: 14px;
+    max-width: 260px;
+  }
+
+  .footer-col h4 {
+    font-size: 12px; font-weight: 700;
+    color: white; letter-spacing: 1.5px;
+    text-transform: uppercase; margin-bottom: 16px;
+  }
+
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+
+  .footer-col a {
+    color: rgba(255,255,255,0.5); text-decoration: none;
+    font-size: 13px; transition: color 0.2s;
+  }
+
+  .footer-col a:hover { color: var(--amarillo); }
+
+  .footer-bottom {
+    max-width: 1200px; margin: 0 auto;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding-top: 24px;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 12px;
+  }
+
+  .footer-bottom a { color: var(--amarillo); text-decoration: none; }
+
+  /* ── ANIMACIONES ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .reveal {
+    opacity: 0; transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .hero-top { grid-template-columns: 1fr; gap: 40px; }
+    .hero-bottom-cards { grid-template-columns: 1fr; }
+    .hero-stats { grid-template-columns: repeat(3,1fr); }
+    .news-grid { grid-template-columns: 1fr; }
+    .services-grid { grid-template-columns: 1fr 1fr; }
+    .calendar-grid { grid-template-columns: 1fr 1fr; }
+    .testimonials-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .nav-links { display: none; }
+  }
+
+  @media (max-width: 600px) {
+    .services-grid { grid-template-columns: 1fr; }
+    .calendar-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .hero-stats { grid-template-columns: 1fr 1fr; }
+  }
+
+  /* ── TUTORIALES ── */
+  #tutoriales { background: var(--azul-noche); }
+  #tutoriales .section-tag { background: rgba(255,184,77,0.15); color: var(--amarillo); }
+  #tutoriales .section-title { color: white; }
+  #tutoriales .section-title span { color: var(--amarillo); }
+  #tutoriales .section-sub { color: rgba(255,255,255,0.55); }
+
+  .tutorials-single {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  .tutorial-main {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: all 0.25s;
+  }
+
+  .tutorial-main:hover {
+    border-color: rgba(255,184,77,0.35);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  }
+
+  .tutorial-video-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16/9;
+    background: #000;
+  }
+
+  .tutorial-video-wrap video {
+    width: 100%; height: 100%;
+    display: block;
+    object-fit: cover;
+  }
+
+  .tutorial-info {
+    padding: 22px 24px;
+  }
+
+  .tutorial-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: rgba(244,131,10,0.18);
+    color: var(--amarillo);
+    font-size: 10px; font-weight: 700;
+    letter-spacing: 1.5px; text-transform: uppercase;
+    padding: 4px 10px; border-radius: 10px;
+    margin-bottom: 10px;
+  }
+
+  .tutorial-info h3 {
+    font-size: 18px; font-weight: 800;
+    color: white; line-height: 1.35;
+    margin-bottom: 8px;
+  }
+
+  .tutorial-info p {
+    font-size: 13px; color: rgba(255,255,255,0.55);
+    line-height: 1.65;
+  }
+
+  .tutorials-cta {
+    margin-top: 24px;
+    text-align: center;
+    padding: 28px;
+    background: rgba(255,255,255,0.03);
+    border: 1px dashed rgba(255,184,77,0.25);
+    border-radius: var(--radius);
+    color: rgba(255,255,255,0.5);
+    font-size: 14px;
+  }
+
+  .tutorials-cta strong { color: var(--amarillo); }
+
+
+  /* ── HERO VIDEO ── */
+  .hero-video-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 24px 64px rgba(0,0,0,0.5);
+    border: 1px solid rgba(255,255,255,0.1);
+    animation: fadeUp 0.6s 0.4s ease both;
+  }
+
+  .hero-video-wrap iframe {
+    width: 100%; height: 100%;
+    border: none; display: block;
+  }
+
+  .hero-video-label {
+    margin-top: 14px;
+    display: flex; align-items: center; gap: 8px;
+    color: rgba(255,255,255,0.45);
+    font-size: 12px; font-weight: 600;
+    animation: fadeUp 0.6s 0.5s ease both;
+  }
+
+  .hero-video-label::before {
+    content: '';
+    width: 8px; height: 8px;
+    background: var(--naranja);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+
+  /* ── CIPAS EXPANDABLE ── */
+  .hero-stat-cipas {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0 !important;
+    padding: 0 !important;
+    cursor: default !important;
+  }
+  .cipas-main-row {
+    display: flex; align-items: center; gap: 16px;
+    padding: 22px 22px 12px 22px;
+  }
+  .cipas-toggle-btn {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 8px 22px 14px 22px;
+    background: none; border: none; width: 100%; cursor: pointer;
+    color: var(--amarillo);
+    font-size: 11px; font-weight: 700;
+    letter-spacing: 1px; text-transform: uppercase;
+    border-top: 1px solid rgba(255,255,255,0.07);
+    transition: color 0.2s;
+  }
+  .cipas-toggle-btn:hover { color: #ffd06a; }
+  .cipas-toggle-icon {
+    display: inline-block;
+    transition: transform 0.3s ease;
+    font-style: normal;
+  }
+  .cipas-toggle-btn.open .cipas-toggle-icon { transform: rotate(180deg); }
+  .cipas-subtypes {
+    display: none; flex-direction: column; gap: 8px;
+    padding: 0 14px 16px 14px;
+  }
+  .cipas-subtypes.open { display: flex; }
+  .cipas-subcard {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-left: 3px solid var(--amarillo);
+    border-radius: 10px;
+    padding: 12px 16px;
+    transition: background 0.2s;
+  }
+  .cipas-subcard:hover { background: rgba(255,255,255,0.1); }
+  .cipas-subcard h4 {
+    font-size: 13px; font-weight: 700;
+    color: white; margin-bottom: 4px;
+  }
+  .cipas-subcard p {
+    font-size: 11px; color: rgba(255,255,255,0.5);
+    line-height: 1.5; margin: 0;
+  }
+
+
+  /* ── CÁTEDRAS EXPANDABLE ── */
+  .hero-stat-catedras {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0 !important;
+    padding: 0 !important;
+    cursor: default !important;
+  }
+  .catedras-main-row {
+    display: flex; align-items: center; gap: 16px;
+    padding: 22px 22px 12px 22px;
+  }
+  .catedras-toggle-btn {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 8px 22px 14px 22px;
+    background: none; border: none; width: 100%; cursor: pointer;
+    color: var(--amarillo);
+    font-size: 11px; font-weight: 700;
+    letter-spacing: 1px; text-transform: uppercase;
+    border-top: 1px solid rgba(255,255,255,0.07);
+    transition: color 0.2s;
+  }
+  .catedras-toggle-btn:hover { color: #ffd06a; }
+  .catedras-toggle-icon {
+    display: inline-block;
+    transition: transform 0.3s ease;
+    font-style: normal;
+  }
+  .catedras-toggle-btn.open .catedras-toggle-icon { transform: rotate(180deg); }
+  .catedras-subtypes {
+    display: none; flex-direction: column; gap: 8px;
+    padding: 0 14px 16px 14px;
+  }
+  .catedras-subtypes.open { display: flex; }
+  .catedras-subcard {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-left: 3px solid var(--amarillo);
+    border-radius: 10px;
+    padding: 12px 16px;
+    transition: background 0.2s;
+  }
+  .catedras-subcard:hover { background: rgba(255,255,255,0.1); }
+  .catedras-subcard h4 {
+    font-size: 13px; font-weight: 700;
+    color: white; margin-bottom: 4px;
+  }
+  .catedras-subcard p {
+    font-size: 11px; color: rgba(255,255,255,0.5);
+    line-height: 1.5; margin: 0;
+  }
+
+  /* ── ENCUENTROS EXPANDABLE ── */
+  .hero-stat-encuentros {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0 !important;
+    padding: 0 !important;
+    cursor: default !important;
+  }
+  .encuentros-main-row {
+    display: flex; align-items: center; gap: 16px;
+    padding: 22px 22px 12px 22px;
+  }
+  .encuentros-toggle-btn {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 8px 22px 14px 22px;
+    background: none; border: none; width: 100%; cursor: pointer;
+    color: var(--amarillo);
+    font-size: 11px; font-weight: 700;
+    letter-spacing: 1px; text-transform: uppercase;
+    border-top: 1px solid rgba(255,255,255,0.07);
+    transition: color 0.2s;
+  }
+  .encuentros-toggle-btn:hover { color: #ffd06a; }
+  .encuentros-toggle-icon {
+    display: inline-block;
+    transition: transform 0.3s ease;
+    font-style: normal;
+  }
+  .encuentros-toggle-btn.open .encuentros-toggle-icon { transform: rotate(180deg); }
+  .encuentros-subtypes {
+    display: none; flex-direction: column; gap: 8px;
+    padding: 0 14px 16px 14px;
+  }
+  .encuentros-subtypes.open { display: flex; }
+  .encuentros-subcard {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-left: 3px solid #4fc3f7;
+    border-radius: 10px;
+    padding: 12px 16px;
+    transition: background 0.2s;
+    text-decoration: none;
+    display: block;
+  }
+  .encuentros-subcard:hover { background: rgba(255,255,255,0.1); }
+  .encuentros-subcard h4 {
+    font-size: 13px; font-weight: 700;
+    color: white; margin-bottom: 4px;
+  }
+  .encuentros-subcard p {
+    font-size: 11px; color: rgba(255,255,255,0.5);
+    line-height: 1.5; margin: 0;
+  }
+  .encuentros-school-tag {
+    display: inline-block;
+    font-size: 9px; font-weight: 700;
+    letter-spacing: 1px; text-transform: uppercase;
+    color: #4fc3f7;
+    margin-bottom: 4px;
+  }
+
+
+  /* ── AJUSTES 27-10-26 ── */
+  .more-link { text-align: center; margin-top: 28px; }
+  .more-link a { color: var(--azul); font-weight: 700; font-size: 14px; text-decoration: none; }
+  .more-link a:hover { color: var(--naranja); }
+  .cal-note { margin-top: 28px; text-align: center; font-size: 13px; color: rgba(255,255,255,0.55); line-height: 1.6; }
+  .cal-note a { color: var(--amarillo); }
+  .story-card { display: flex; flex-direction: column; text-decoration: none; color: inherit; transition: all 0.25s; }
+  .story-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
+  .story-card .testimonial-text { font-style: normal; font-weight: 600; color: var(--azul-noche); flex: 1; }
+  .story-card::before { content: none; }
+  .video-fallback { display: inline-block; margin-top: 8px; font-size: 11px; font-weight: 600; color: var(--amarillo); text-decoration: none; opacity: 0.85; }
+  .video-fallback:hover { opacity: 1; text-decoration: underline; }
+  .tut-fallback { display: block; text-align: center; padding: 10px 0 0; }
+  .story-link { margin-top: 18px; font-size: 13px; font-weight: 700; color: var(--azul); }
+  .video-soon { display: inline-block; margin-top: 8px; font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--amarillo); opacity: 0.8; }
+  .nav-toggle { display: none; background: none; border: none; color: white; font-size: 24px; cursor: pointer; padding: 6px 10px; }
+  @media (max-width: 900px) {
+    .nav-toggle { display: block; }
+    .nav-links.open {
+      display: flex; flex-direction: column; gap: 18px;
+      position: absolute; top: 64px; left: 0; right: 0;
+      background: rgba(13,27,42,0.98); padding: 24px 5%;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .nav-links.open .nav-cta { align-self: flex-start; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-badge">UN</div>
+    <div class="nav-logo-text">
+      <span class="nav-logo-top">UNAD</span>
+      <span class="nav-logo-bottom">Vida Académica</span>
+    </div>
+  </a>
+  <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" onclick="toggleNav(this)">☰</button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#noticias">Noticias</a></li>
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#calendario">Calendario</a></li>
+    <li><a href="#egresados">Egresados</a></li>
+    <li><a href="#tutoriales">Tutoriales</a></li>
+    <li><a href="#contacto" class="nav-cta">Contáctanos</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-shapes"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <!-- FILA SUPERIOR: texto + video -->
+    <div class="hero-top">
+      <div class="hero-left">
+        <div class="hero-eyebrow">Universidad Nacional Abierta y a Distancia</div>
+        <h1 class="hero-title">Tu vida académica<br><span>en la UNAD</span></h1>
+        <p class="hero-desc">Donde el diálogo, la gestión del conocimiento y las pedagogías activas permiten construir experiencias de aprendizaje significativas.</p>
+        <div class="hero-actions">
+          <a href="#servicios" class="btn-primary">Explorar servicios</a>
+          <a href="#noticias" class="btn-outline">Ver noticias</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-video-wrap">
+          <iframe
+            src="https://drive.google.com/file/d/1bJyff03Vh99FpuW8rUNLVneE4K45NZRg/preview"
+            title="Vida Académica UNAD"
+            allow="autoplay"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <a class="video-fallback" href="https://drive.google.com/file/d/1bJyff03Vh99FpuW8rUNLVneE4K45NZRg/view" target="_blank" rel="noopener">¿No carga el video? Ábrelo en Google Drive ↗</a>
+        <p class="hero-video-label">Video institucional · Vida Académica UNAD</p>
+      </div>
+    </div>
+    <!-- FILA INFERIOR: tarjetas CIPAS, Cátedras, Encuentros -->
+    <div class="hero-bottom-cards">
+      <div class="hero-stat hero-stat-cipas" style="text-align:left; display:flex;">
+        <div class="cipas-main-row">
+          <span style="font-size:32px; flex-shrink:0;">🤝</span>
+          <div>
+            <a href="https://viaci.unad.edu.co/index.php/vida-academica-2" target="_blank" rel="noopener" style="text-decoration:none;">
+              <span class="hero-stat-num" style="font-size:17px; display:block; margin-bottom:4px; text-align:left;">CIPAS <span style="font-size:11px; color:var(--amarillo);">↗</span></span>
+            </a>
+            <span class="hero-stat-label" style="font-size:12px; line-height:1.5; display:block; text-align:left;">Comunidades de Interacción y Participación Académica y Social: espacios colaborativos donde los estudiantes construyen conocimiento de manera conjunta.</span>
+          </div>
+        </div>
+        <button class="cipas-toggle-btn" onclick="toggleCipas(this)">
+          Ver tipologías de CIPAS
+          <i class="cipas-toggle-icon">▾</i>
+        </button>
+        <div class="cipas-subtypes" id="cipas-subtypes">
+          <div class="cipas-subcard">
+            <h4>🆕 CIPAS de Primera Matrícula</h4>
+            <p>Espacio de bienvenida e integración para estudiantes que inician su vida universitaria en la UNAD.</p>
+            <div style="margin-top:12px;border-radius:8px;overflow:hidden;">
+              <iframe
+                src="https://drive.google.com/file/d/11KIE_yHVXqBzpcL4DbI5qC_bRowaB02N/preview"
+                title="Video CIPAS de Primera Matrícula"
+                width="100%"
+                height="315"
+                allow="autoplay"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <a class="video-fallback" href="https://drive.google.com/file/d/11KIE_yHVXqBzpcL4DbI5qC_bRowaB02N/view" target="_blank" rel="noopener">¿No carga el video? Ábrelo en Google Drive ↗</a>
+          </div>
+          <div class="cipas-subcard">
+            <h4>📘 CIPAS de Cursos de Alta Complejidad</h4>
+            <p>Acompañamiento colaborativo en cursos que requieren mayor dedicación y apoyo entre pares.</p>
+            <div style="margin-top:12px;border-radius:8px;overflow:hidden;">
+              <iframe
+                src="https://drive.google.com/file/d/13sRup5Xe07MlphhjY-08t2x3r56wxI8g/preview"
+                title="Video CIPAS de Cursos de Alta Complejidad"
+                width="100%"
+                height="315"
+                allow="autoplay"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <a class="video-fallback" href="https://drive.google.com/file/d/13sRup5Xe07MlphhjY-08t2x3r56wxI8g/view" target="_blank" rel="noopener">¿No carga el video? Ábrelo en Google Drive ↗</a>
+          </div>
+          <div class="cipas-subcard">
+            <h4>👨‍🏫 CIPAS Dinamizada por H-Mediador</h4>
+            <p>Comunidad liderada por un tutor o mediador que orienta el proceso de aprendizaje del grupo.</p>
+            <div style="margin-top:12px;border-radius:8px;overflow:hidden;">
+              <iframe
+                src="https://drive.google.com/file/d/1sTC4ZJ-hLDhG4imMkMfmSqGSyZH5jWQB/preview"
+                title="Video CIPAS Dinamizada por H-Mediador"
+                width="100%"
+                height="315"
+                allow="autoplay"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <a class="video-fallback" href="https://drive.google.com/file/d/1sTC4ZJ-hLDhG4imMkMfmSqGSyZH5jWQB/view" target="_blank" rel="noopener">¿No carga el video? Ábrelo en Google Drive ↗</a>
+          </div>
+          <div class="cipas-subcard">
+            <h4>🙋 CIPAS Dinamizada por H-Estudiante</h4>
+            <p>Espacio autogestionado donde un estudiante asume el rol de líder y dinamizador de la comunidad.</p>
+            <div style="margin-top:12px;border-radius:8px;overflow:hidden;">
+              <iframe
+                src="https://drive.google.com/file/d/1DCt-_2CAwE3TmT-QaS524XVbafhLkHLX/preview"
+                title="Video CIPAS Dinamizada por H-Estudiante"
+                width="100%"
+                height="315"
+                allow="autoplay"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <a class="video-fallback" href="https://drive.google.com/file/d/1DCt-_2CAwE3TmT-QaS524XVbafhLkHLX/view" target="_blank" rel="noopener">¿No carga el video? Ábrelo en Google Drive ↗</a>
+          </div>
+          <div class="cipas-subcard">
+            <h4>🌍 CIPAS Territoriales</h4>
+            <p>Comunidades con enfoque social que nacen desde los territorios, impulsando el surgimiento de líderes transformadores comprometidos con el desarrollo de sus comunidades.</p>
+            <div style="margin-top:12px;border-radius:8px;overflow:hidden;">
+              <iframe
+                src="https://drive.google.com/file/d/1aBDXUJYFOQTNFiWranw7yTk_YmPrxNzo/preview"
+                title="Video CIPAS Territoriales"
+                width="100%"
+                height="315"
+                allow="autoplay"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <a class="video-fallback" href="https://drive.google.com/file/d/1aBDXUJYFOQTNFiWranw7yTk_YmPrxNzo/view" target="_blank" rel="noopener">¿No carga el video? Ábrelo en Google Drive ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-stat hero-stat-catedras" style="text-align:left; display:flex;">
+        <div class="catedras-main-row">
+          <span style="font-size:32px; flex-shrink:0;">🎓</span>
+          <div>
+            <a href="https://eventos.unad.edu.co/catedra-abierta" target="_blank" rel="noopener" style="text-decoration:none;">
+              <span class="hero-stat-num" style="font-size:17px; display:block; margin-bottom:4px; text-align:left;">Cátedras Abiertas <span style="font-size:11px; color:var(--amarillo);">↗</span></span>
+            </a>
+            <span class="hero-stat-label" style="font-size:12px; line-height:1.5; display:block; text-align:left;">Conferencias y eventos académicos abiertos a toda la comunidad universitaria para enriquecer la formación disciplinar.</span>
+          </div>
+        </div>
+        <button class="catedras-toggle-btn" onclick="toggleCatedras(this)">
+          Ver cátedras
+          <i class="catedras-toggle-icon">▾</i>
+        </button>
+        <div class="catedras-subtypes" id="catedras-subtypes">
+          <a href="https://vider.unad.edu.co/index.php/formacion-comunitaria/catedra-abierta-orlando-fals-borda-caofb" target="_blank" rel="noopener" class="catedras-subcard" style="text-decoration:none; display:block;">
+            <h4>🌱 Cátedra Orlando Fals Borda <span style="font-size:10px; color:var(--amarillo);">↗</span></h4>
+            <p>Espacio de pensamiento crítico que honra el legado del sociólogo colombiano, padre de la Investigación Acción Participativa (IAP) y promotor de una ciencia comprometida con las comunidades.</p>
+          </a>
+          <a href="https://vider.unad.edu.co/index.php/component/content/article/177-catedra-abierta-miguel-ramon-martinez?catid=20&Itemid=179" target="_blank" rel="noopener" class="catedras-subcard" style="text-decoration:none; display:block;">
+            <h4>📖 Cátedra Miguel Ramón Martínez <span style="font-size:10px; color:var(--amarillo);">↗</span></h4>
+            <p>Cátedra que rinde homenaje a uno de los grandes referentes del pensamiento pedagógico y solidario de la UNAD, promoviendo sus aportes a la educación abierta y a distancia.</p>
+          </a>
+        </div>
+      </div>
+      <div class="hero-stat hero-stat-encuentros" style="text-align:left; display:flex;">
+        <div class="encuentros-main-row">
+          <span style="font-size:32px; flex-shrink:0;">📚</span>
+          <div>
+            <span class="hero-stat-num" style="font-size:17px; display:block; margin-bottom:4px; text-align:left;">Encuentros de Fortalecimiento Disciplinar</span>
+            <span class="hero-stat-label" style="font-size:12px; line-height:1.5; display:block; text-align:left;">Espacios de profundización académica que fortalecen las competencias propias de cada campo de conocimiento.</span>
+          </div>
+        </div>
+        <button class="encuentros-toggle-btn" onclick="toggleEncuentros(this)">
+          Ver congresos por escuela
+          <i class="encuentros-toggle-icon">▾</i>
+        </button>
+        <div class="encuentros-subtypes" id="encuentros-subtypes">
+          <a href="https://eventos.unad.edu.co/eventos/2026/expotech/index.html" target="_blank" rel="noopener" class="encuentros-subcard">
+            <span class="encuentros-school-tag">ECBTI</span>
+            <h4>🖥️ Congreso EXPOTECH</h4>
+            <p>Ciencias Básicas, Tecnología e Ingeniería · Anual</p>
+          </a>
+          <a href="https://eventos.unad.edu.co/iv-congreso-internacional-de-psicologia" target="_blank" rel="noopener" class="encuentros-subcard">
+            <span class="encuentros-school-tag">ECSAH</span>
+            <h4>🎭 Congreso Internacional de Psicología</h4>
+            <p>Ciencias Sociales, Artes y Humanidades · Anual</p>
+          </a>
+          <a href="https://eventos.unad.edu.co/eventos/2025/cicaa/" target="_blank" rel="noopener" class="encuentros-subcard">
+            <span class="encuentros-school-tag">ECAPMA</span>
+            <h4>🌿 Congreso de Ciencias Agrícolas y del Medio Ambiente</h4>
+            <p>Agronomía, Zootecnia y Medicina Veterinaria · Anual</p>
+          </a>
+          <a href="https://prospecta.unad.edu.co/" target="_blank" rel="noopener" class="encuentros-subcard">
+            <span class="encuentros-school-tag">ECACEN</span>
+            <h4>📊 Congreso Internacional Prospecta</h4>
+            <p>Gestión empresarial, finanzas y economía solidaria · Anual</p>
+          </a>
+          <a href="https://eventos.unad.edu.co/eventos/2026/ciice/index.html" target="_blank" rel="noopener" class="encuentros-subcard">
+            <span class="encuentros-school-tag">ECEDU</span>
+            <h4>🎓 Congreso Internacional de Investigación en Ciencias de la Educación (CIICE)</h4>
+            <p>Didáctica, formación docente y e-learning · Anual</p>
+          </a>
+          <a href="https://eventos.unad.edu.co/eventos/2025/fika-liv/" target="_blank" rel="noopener" class="encuentros-subcard">
+            <span class="encuentros-school-tag">ECISA</span>
+            <h4>💊 Congreso Internacional FIKA LIV: Pausa para la vida</h4>
+            <p>Ciencias de la Salud · Anual</p>
+          </a>
+          <a href="https://eventos.unad.edu.co/eventos/2025/poded/" target="_blank" rel="noopener" class="encuentros-subcard">
+            <span class="encuentros-school-tag">ECJP · ECEDU</span>
+            <h4>⚖️ Congreso Internacional de Política, Derecho y Educación (PODED)</h4>
+            <p>Análisis de la justicia y el impacto de la era digital en la ciudadanía · Organizado con ECEDU</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NOTICIAS -->
+<section id="noticias">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">Actualidad</span>
+      <h2 class="section-title">Noticias y <span>convocatorias</span></h2>
+      <p class="section-sub">Mantente al día con todo lo que pasa en Vida Académica UNAD.</p>
+    </div>
+    <div class="news-grid reveal" id="news-grid" aria-live="polite">
+      <a href="https://noticias.unad.edu.co/index.php/noticias-unad/laboratorio-de-metrologia-de-la-unad-recibio-acreditacion-nacional-por-su-competencia-tecnica" target="_blank" rel="noopener" class="news-card">
+        <div class="news-img news-img-featured" style="background:linear-gradient(180deg, rgba(0,26,60,.05) 0%, rgba(0,26,60,.55) 100%), url('https://noticias.unad.edu.co/images/2026/Portada-noticia-laboratorio-metrologia.jpg') center/cover no-repeat;">
+          <span class="news-tag-pill" style="position:relative;z-index:1;">Institucional</span>
+        </div>
+        <div class="news-body">
+          <h3 class="news-title">Laboratorio de Metrología de la UNAD recibió acreditación nacional por su competencia técnica</h3>
+          <p class="news-meta">28 de noviembre de 2026</p>
+        </div>
+      </a>
+      <a href="https://noticias.unad.edu.co/index.php/noticias-unad/bogota-y-la-unad-seran-sede-del-ix-encuentro-latinoamericano-de-incubadoras-en-2027" target="_blank" rel="noopener" class="news-card">
+        <div class="news-img" style="background:linear-gradient(180deg, rgba(0,26,60,.05) 0%, rgba(0,26,60,.55) 100%), url('https://noticias.unad.edu.co/images/2026/VIEM/innculat%202027.jpg') center/cover no-repeat;">
+          <span class="news-tag-pill" style="position:relative;z-index:1;">Eventos</span>
+        </div>
+        <div class="news-body">
+          <h3 class="news-title">Bogotá y la UNAD serán sede del IX Encuentro Latinoamericano de Incubadoras en 2027</h3>
+          <p class="news-meta">27 de noviembre de 2026</p>
+        </div>
+      </a>
+      <a href="https://noticias.unad.edu.co/index.php/noticias-unad/81-iniciativas-y-38-aliados-se-unieron-en-los-premios-uniendo-distancias-tv" target="_blank" rel="noopener" class="news-card">
+        <div class="news-img" style="background:linear-gradient(180deg, rgba(0,26,60,.05) 0%, rgba(0,26,60,.55) 100%), url('https://noticias.unad.edu.co/images/2026/Portada-noticia-premios.jpg') center/cover no-repeat;">
+          <span class="news-tag-pill" style="position:relative;z-index:1;">Eventos</span>
+        </div>
+        <div class="news-body">
+          <h3 class="news-title">81 iniciativas y 38 aliados se unieron en los Premios Uniendo Distancias TV</h3>
+          <p class="news-meta">26 de noviembre de 2026</p>
+        </div>
+      </a>
+    </div>
+    <p class="more-link reveal"><a href="https://noticias.unad.edu.co/index.php/unad-noticias/todas" target="_blank" rel="noopener">Ver todas las noticias UNAD →</a></p>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">Servicios</span>
+      <h2 class="section-title">Todo lo que <span>necesitas</span></h2>
+      <p class="section-sub">Desde inscripciones hasta bienestar universitario, tenemos el servicio que buscas.</p>
+    </div>
+    <div class="services-grid reveal">
+      <div class="service-card">
+        <div class="service-icon">📋</div>
+        <h3 class="service-title">Inscripciones y matrículas</h3>
+        <p class="service-desc">Consulta fechas, requisitos y realiza tu proceso de matrícula de forma 100% virtual.</p>
+        <a href="https://estudios.unad.edu.co/inscripciones-y-matriculas" target="_blank" rel="noopener" class="service-link">Iniciar proceso →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🏅</div>
+        <h3 class="service-title">Becas y financiación</h3>
+        <p class="service-desc">Conoce las convocatorias de becas internas, Icetex y programas de apoyo económico disponibles.</p>
+        <a href="https://estudios.unad.edu.co/financiacion" target="_blank" rel="noopener" class="service-link">Ver convocatorias →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🎓</div>
+        <h3 class="service-title">Proceso de grados</h3>
+        <p class="service-desc">Todo sobre requisitos de grado, opciones de trabajo de grado y ceremonias de graduación.</p>
+        <a href="https://academia.unad.edu.co/pregrado-posgrado/proximos-a-graduarse/grados" target="_blank" rel="noopener" class="service-link">Consultar requisitos →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📚</div>
+        <h3 class="service-title">Recursos académicos</h3>
+        <p class="service-desc">Accede a la biblioteca virtual, bases de datos científicas y repositorios de investigación.</p>
+        <a href="https://biblioteca.unad.edu.co" target="_blank" rel="noopener" class="service-link">Explorar recursos →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💆</div>
+        <h3 class="service-title">Bienestar universitario</h3>
+        <p class="service-desc">Apoyo psicológico, orientación vocacional y programas de salud para estudiantes activos.</p>
+        <a href="https://visae.unad.edu.co/bienestar" target="_blank" rel="noopener" class="service-link">Agendar cita →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🌐</div>
+        <h3 class="service-title">Campus virtual</h3>
+        <p class="service-desc">Accede a tus cursos, calificaciones y comunicados directamente desde el campus en línea.</p>
+        <a href="https://campus.unad.edu.co" target="_blank" rel="noopener" class="service-link">Ir al campus →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALENDARIO -->
+<section id="calendario">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">Agenda</span>
+      <h2 class="section-title">Calendario <span>académico</span></h2>
+      <p class="section-sub">Fechas clave de los periodos 16-04 y 16-05. No pierdas ningún plazo importante.</p>
+    </div>
+    <div class="calendar-grid reveal">
+      <div class="cal-card">
+        <p class="cal-date">13 Oct 2026</p>
+        <p class="cal-event">Inicio del periodo académico 16-05</p>
+        <span class="cal-type type-inscripcion">Inicio</span>
+      </div>
+      <div class="cal-card">
+        <p class="cal-date">21 Oct – 21 Nov 2026</p>
+        <p class="cal-event">Revisión de solicitudes de grados ordinarios (tercera fecha)</p>
+        <span class="cal-type type-grado">Grados</span>
+      </div>
+      <div class="cal-card">
+        <p class="cal-date">26 Oct – 4 Nov 2026</p>
+        <p class="cal-event">Revisión de solicitudes de grados por ventanilla (quinta fecha)</p>
+        <span class="cal-type type-grado">Grados</span>
+      </div>
+      <div class="cal-card">
+        <p class="cal-date">26 Nov 2026</p>
+        <p class="cal-event">Envío de títulos de grados por ventanilla a los centros</p>
+        <span class="cal-type type-grado">Grados</span>
+      </div>
+      <div class="cal-card">
+        <p class="cal-date">Dic 2026</p>
+        <p class="cal-event">Finalización del periodo académico 16-04</p>
+        <span class="cal-type type-matricula">Administrativo</span>
+      </div>
+      <div class="cal-card">
+        <p class="cal-date">18–19 Dic 2026</p>
+        <p class="cal-event">Ceremonias de grados ordinarios (tercera fecha)</p>
+        <span class="cal-type type-grado">Grados</span>
+      </div>
+      <div class="cal-card">
+        <p class="cal-date">28 Dic 2026 – 3 Ene 2027</p>
+        <p class="cal-event">Semana de receso del periodo 16-05</p>
+        <span class="cal-type type-matricula">Administrativo</span>
+      </div>
+      <div class="cal-card">
+        <p class="cal-date">22 Feb 2027</p>
+        <p class="cal-event">Finalización del periodo académico 16-05</p>
+        <span class="cal-type type-matricula">Administrativo</span>
+      </div>
+    </div>
+    <p class="cal-note reveal">Fechas tomadas del calendario académico UNAD 2026; pueden ajustarse por acuerdos posteriores. Verifica siempre en el <a href="https://estudios.unad.edu.co/inscripciones-y-matriculas" target="_blank" rel="noopener">calendario oficial de inscripciones y matrículas</a>.</p>
+  </div>
+</section>
+
+<!-- EGRESADOS -->
+<section id="egresados">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">Comunidad</span>
+      <h2 class="section-title">Voces <span>Unadistas</span></h2>
+      <p class="section-sub">Historias de estudiantes y egresados publicadas en Talento Unadista, la sección de Noticias UNAD.</p>
+    </div>
+    <div class="testimonials-grid reveal">
+      <a href="https://noticias.unad.edu.co/index.php/noticias-unad/talento-unadista-yadier-heredia-mena-una-vida-transformada-desde-la-tecnologia-y-la-vocacion-de-servicio" target="_blank" rel="noopener" class="testimonial-card story-card">
+        <p class="testimonial-text">Yadier Heredia Mena: una vida transformada desde la tecnología y la vocación de servicio</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background: #0057A8;">YH</div>
+          <div class="author-info">
+            <p class="name">Yadier Heredia Mena</p>
+            <p class="program">Talento Unadista · 1 de octubre de 2026</p>
+          </div>
+        </div>
+        <span class="story-link">Leer historia →</span>
+      </a>
+      <a href="https://noticias.unad.edu.co/index.php/noticias-unad/de-riobamba-a-bogota-el-viaje-de-edwin-cuadrado-para-cumplir-su-sueno-de-ser-bachiller-unad" target="_blank" rel="noopener" class="testimonial-card story-card">
+        <p class="testimonial-text">El viaje de Edwin Cuadrado para cumplir su sueño de ser bachiller UNAD</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background: #F4830A;">EC</div>
+          <div class="author-info">
+            <p class="name">Edwin Cuadrado</p>
+            <p class="program">Talento Unadista · 21 de julio de 2026</p>
+          </div>
+        </div>
+        <span class="story-link">Leer historia →</span>
+      </a>
+      <a href="https://noticias.unad.edu.co/index.php/noticias-unad/talento-unadista-edgar-rey-una-vida-construida-desde-el-conocimiento" target="_blank" rel="noopener" class="testimonial-card story-card">
+        <p class="testimonial-text">Edgar Rey: una vida construida desde el conocimiento</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background: #0a7c5c;">ER</div>
+          <div class="author-info">
+            <p class="name">Edgar Rey</p>
+            <p class="program">Talento Unadista · 21 de julio de 2026</p>
+          </div>
+        </div>
+        <span class="story-link">Leer historia →</span>
+      </a>
+    </div>
+    <p class="more-link reveal"><a href="https://noticias.unad.edu.co/index.php/lideres-unadistas" target="_blank" rel="noopener">Conoce más historias de Talento Unadista →</a></p>
+  </div>
+</section>
+<!-- TUTORIALES -->
+<section id="tutoriales">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">Aprende paso a paso</span>
+      <h2 class="section-title">Tutoriales y <span>videos</span></h2>
+      <p class="section-sub">Guías prácticas para que navegues sin complicaciones los procesos académicos de la UNAD.</p>
+    </div>
+    <div class="tutorials-single reveal">
+
+      <!-- VIDEO PRINCIPAL -->
+      <div class="tutorial-main">
+        <div class="tutorial-video-wrap">
+          <iframe
+            src="https://drive.google.com/file/d/1MyFcDeruP2KxbmhZjKD9hXY9Z0iUaWAM/preview"
+            title="Tutorial: inscripción a CIPAS"
+            allow="autoplay"
+            allowfullscreen
+            style="width:100%;height:100%;border:none;display:block;">
+          </iframe>
+        </div>
+        <a class="video-fallback tut-fallback" href="https://drive.google.com/file/d/1MyFcDeruP2KxbmhZjKD9hXY9Z0iUaWAM/view" target="_blank" rel="noopener">¿No carga el video? Ábrelo en Google Drive ↗</a>
+        <div class="tutorial-info">
+          <span class="tutorial-badge">▶ Tutorial</span>
+          <h3>Inscripción a CIPAS</h3>
+          <p>Aprende cómo completar tu inscripción a las Comunidades de Interacción y Participación Académica y Social (CIPAS) desde el campus virtual paso a paso.</p>
+        </div>
+      </div>
+
+      <div class="tutorials-cta">
+        ¿Tienes un proceso que quieras ver explicado?<br>
+        <strong>Escríbenos y lo agregamos.</strong>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <span class="section-tag">Contacto</span>
+      <h2 class="section-title">¿Tienes alguna <span>pregunta?</span></h2>
+      <p class="section-sub">Nuestro equipo está disponible para orientarte en tu proceso académico.</p>
+    </div>
+    <div class="contact-grid reveal">
+      <div class="contact-info">
+        <h3>Estamos aquí para ayudarte</h3>
+        <p>Si tienes dudas sobre inscripciones, becas, grados o cualquier trámite académico, no dudes en escribirnos o llamarnos. También puedes visitarnos en tu CEAD más cercano.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div class="contact-item-text">
+              <p class="label">Sede principal</p>
+              <p class="value">Calle 14 Sur # 14-23, Bogotá</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div class="contact-item-text">
+              <p class="label">Línea de atención UNAD</p>
+              <p class="value"><a href="tel:+573232641617" style="color:inherit;text-decoration:none;">323 264 1617</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">✉️</div>
+            <div class="contact-item-text">
+              <p class="label">Correo</p>
+              <p class="value">vidaacademica@unad.edu.co</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">🕐</div>
+            <div class="contact-item-text">
+              <p class="label">Atención</p>
+              <p class="value">Lunes a viernes, 8am – 6pm</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form">
+        <p class="form-title">Envíanos un mensaje</p>
+        <form action="https://formsubmit.co/respuestasencuestas0.0@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Nuevo mensaje - Vida Académica UNAD">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nombre</label>
+              <input type="text" name="Nombre" placeholder="Tu nombre completo" required>
+            </div>
+            <div class="form-group">
+              <label>Correo electrónico</label>
+              <input type="email" name="Correo electrónico" placeholder="correo@ejemplo.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Programa académico</label>
+            <select name="Programa académico">
+              <option>Selecciona tu programa</option>
+              <option>Ingeniería de Sistemas</option>
+              <option>Psicología</option>
+              <option>Administración de Empresas</option>
+              <option>Derecho</option>
+              <option>Medicina Veterinaria</option>
+              <option>Tecnología en Regencia de Farmacia</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Asunto</label>
+            <select name="Asunto">
+              <option>Selecciona el asunto</option>
+              <option>Información sobre inscripciones</option>
+              <option>Becas y financiación</option>
+              <option>Proceso de grados</option>
+              <option>Campus virtual</option>
+              <option>Bienestar universitario</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Mensaje</label>
+            <textarea name="Mensaje" placeholder="Escribe tu consulta aquí..." required></textarea>
+          </div>
+          <button type="submit" class="btn-form">Enviar mensaje</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:4px;">
+        <div style="width:32px;height:32px;background:var(--azul);border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:900;color:white;">UN</div>
+        <span style="color:white;font-weight:700;font-size:15px;">Vida Académica</span>
+      </div>
+      <p>Universidad Nacional Abierta y a Distancia — Acompañando a Colombia desde 1981 con educación accesible y de calidad.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Servicios</h4>
+      <ul>
+        <li><a href="https://estudios.unad.edu.co/inscripciones-y-matriculas" target="_blank" rel="noopener">Inscripciones</a></li>
+        <li><a href="https://estudios.unad.edu.co/becas-y-financiacion" target="_blank" rel="noopener">Becas</a></li>
+        <li><a href="https://estudios.unad.edu.co/grados" target="_blank" rel="noopener">Grados</a></li>
+        <li><a href="https://estudios.unad.edu.co/bienestar-universitario" target="_blank" rel="noopener">Bienestar</a></li>
+        <li><a href="https://biblioteca.unad.edu.co" target="_blank" rel="noopener">Biblioteca</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Información</h4>
+      <ul>
+        <li><a href="https://noticias.unad.edu.co" target="_blank" rel="noopener">Noticias</a></li>
+        <li><a href="https://estudios.unad.edu.co/calendario-academico" target="_blank" rel="noopener">Calendario</a></li>
+        <li><a href="https://sig.unad.edu.co/documentacion/reglamentos" target="_blank" rel="noopener">Reglamento</a></li>
+        <li><a href="https://transparencia.unad.edu.co" target="_blank" rel="noopener">Transparencia</a></li>
+        <li><a href="https://pqrs.unad.edu.co" target="_blank" rel="noopener">PQRS</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Redes sociales</h4>
+      <ul>
+        <li><a href="https://facebook.com/unad" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://instagram.com/unad.oficial" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://twitter.com/UNAD_Colombia" target="_blank" rel="noopener">X (Twitter)</a></li>
+        <li><a href="https://youtube.com/unad" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://unad.edu.co" target="_blank" rel="noopener">Sitio oficial</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 UNAD — Universidad Nacional Abierta y a Distancia</span>
+    <span>Diseñado para <a href="#">Vida Académica UNAD</a></span>
+  </div>
+</footer>
+
+<script>
+  // Reveal on scroll
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 80);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+
+  // Nav active on scroll
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 80) current = s.getAttribute('id');
+    });
+    navLinks.forEach(a => {
+      a.style.color = a.getAttribute('href') === '#' + current ? 'var(--amarillo)' : '';
+    });
+  });
+</script>
+
+<script>
+  function toggleNav(btn) {
+    const links = document.getElementById('nav-links');
+    const open = links.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+    btn.textContent = open ? '✕' : '☰';
+  }
+  document.querySelectorAll('#nav-links a').forEach(a => a.addEventListener('click', () => {
+    const links = document.getElementById('nav-links');
+    if (links.classList.contains('open')) toggleNav(document.querySelector('.nav-toggle'));
+  }));
+</script>
+
+<script>
+  function toggleCipas(btn) {
+    const subtypes = document.getElementById('cipas-subtypes');
+    btn.classList.toggle('open');
+    subtypes.classList.toggle('open');
+    const isOpen = btn.classList.contains('open');
+    btn.childNodes[0].textContent = (isOpen ? 'Ocultar tipologías' : 'Ver tipologías de CIPAS') + ' ';
+  }
+</script>
+
+
+<script>
+  function toggleCatedras(btn) {
+    const subtypes = document.getElementById('catedras-subtypes');
+    btn.classList.toggle('open');
+    subtypes.classList.toggle('open');
+    const isOpen = btn.classList.contains('open');
+    btn.childNodes[0].textContent = (isOpen ? 'Ocultar cátedras' : 'Ver cátedras') + ' ';
+  }
+</script>
+
+<script>
+  function toggleEncuentros(btn) {
+    const subtypes = document.getElementById('encuentros-subtypes');
+    btn.classList.toggle('open');
+    subtypes.classList.toggle('open');
+    const isOpen = btn.classList.contains('open');
+    btn.childNodes[0].textContent = (isOpen ? 'Ocultar congresos' : 'Ver congresos por escuela') + ' ';
+  }
+</script>
+
+<script>
+  // Noticias automÃ¡ticas: trae las 3 mÃ¡s recientes de noticias.unad.edu.co vÃ­a /api/noticias.
+  // Si la funciÃ³n falla, se conservan las tarjetas fijas del HTML.
+  (function () {
+    const grid = document.getElementById('news-grid');
+    if (!grid || !window.fetch) return;
+    const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const tag = t => /congreso|encuentro|foro|premio|feria|semana|jornada|evento|sede/i.test(t) ? 'Eventos'
+                   : /programa|maestr|doctorad|matr[iÃ­]cula|inscripci|beca|curso|diplomado|acad[eÃ©]mic|estudiante/i.test(t) ? 'AcadÃ©mico'
+                   : 'Institucional';
+    const fecha = d => new Date(d).toLocaleDateString('es-CO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Bogota' });
+    fetch('/api/noticias')
+      .then(r => r.ok ? r.json() : Promise.reject(r.status))
+      .then(news => {
+        if (!Array.isArray(news) || !news.length) return;
+        grid.innerHTML = news.map((n, i) => `
+      <a href="${esc(n.link)}" target="_blank" rel="noopener" class="news-card">
+        <div class="news-img${i === 0 ? ' news-img-featured' : ''}" style="background:linear-gradient(180deg, rgba(0,26,60,.05) 0%, rgba(0,26,60,.55) 100%)${n.img ? `, url('${esc(encodeURI(n.img))}') center/cover no-repeat` : ', var(--azul, #003a70)'};">
+          <span class="news-tag-pill" style="position:relative;z-index:1;">${tag(n.title)}</span>
+        </div>
+        <div class="news-body">
+          <h3 class="news-title">${esc(n.title)}</h3>
+          <p class="news-meta">${fecha(n.date)}</p>
+        </div>
+      </a>`).join('');
+      })
+      .catch(() => {});
+  })();
+</script>
+</body>
+</html>
