@@ -1648,7 +1648,7 @@
         if (!Array.isArray(news) || !news.length) return;
         grid.innerHTML = news.map((n, i) => `
       <a href="${esc(n.link)}" target="_blank" rel="noopener" class="news-card">
-        <div class="news-img${i === 0 ? ' news-img-featured' : ''}" style="background:linear-gradient(180deg, rgba(0,26,60,.05) 0%, rgba(0,26,60,.55) 100%)${n.img ? `, url('${esc(encodeURI(n.img))}') center/cover no-repeat` : ', var(--azul, #003a70)'};">
+        <div class="news-img${i === 0 ? ' news-img-featured' : ''}" style="background:linear-gradient(180deg, rgba(0,26,60,.05) 0%, rgba(0,26,60,.55) 100%)${n.img ? `, url('${esc(n.img.replace(/ /g, '%20').replace(/'/g, '%27'))}') center/cover no-repeat` : ', var(--azul, #003a70)'};">
           <span class="news-tag-pill" style="position:relative;z-index:1;">${tag(n.title)}</span>
         </div>
         <div class="news-body">
