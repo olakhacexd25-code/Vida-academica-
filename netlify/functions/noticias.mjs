@@ -60,6 +60,28 @@ const obtener = (url, saltos = 3) =>
     req.on('error', reject);
   });
 
+// GET binario (imágenes), con la misma cadena de certificados.
+const obtenerBinario = (url, saltos = 3) =>
+  new Promise((resolve, reject) => {
+    const req = https.get(url, { agent: agente, headers: { 'User-Agent': 'VidaAcademica-Noticias/1.0' }, timeout: 10000 }, (res) => {
+      if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location && saltos > 0) {
+        res.resume();
+        const sig = new URL(res.headers.location, url);
+        if (sig.origin !== BASE) return reject(new Error('Redirección fuera de noticias.unad.edu.co'));
+        return resolve(obtenerBinario(sig.href, saltos - 1));
+      }
+      if (res.statusCode !== 200) {
+        res.resume();
+        return reject(new Error(`HTTP ${res.statusCode}`));
+      }
+      const partes = [];
+      res.on('data', (c) => partes.push(c));
+      res.on('end', () => resolve({ tipo: res.headers['content-type'] || '', cuerpo: Buffer.concat(partes) }));
+    });
+    req.on('timeout', () => req.destroy(new Error('Tiempo de espera agotado')));
+    req.on('error', reject);
+  });
+
 const FEED ='https://noticias.unad.edu.co/index.php/unad-noticias/todas?format=feed&type=rss';
 const EXCLUIR = /bolet[ií]n semanal|opini[oó]n/i; // fuera boletines y columnas de opinión
 const CANTIDAD = 3;
@@ -107,7 +129,39 @@ const campo = (item, tag) => {
   return m ? decode(m[1]) : '';
 };
 
-export default async () => {
+// Las imágenes se sirven desde el propio sitio (/api/noticias/img?u=...). Así el navegador no se
+// conecta directo a noticias.unad.edu.co: dentro de la red de la UNAD ese dominio resuelve a una
+// IP privada (172.22.x.x) y Chrome bloquea la imagen por "Local Network Access".
+const proxyImg = (src) => (src ? `/api/noticias/img?u=${encodeURIComponent(src)}` : '');
+
+const servirImagen = async (req) => {
+  let url;
+  try {
+    url = new URL(new URL(req.url).searchParams.get('u') || '');
+  } catch {
+    return new Response('URL inválida', { status: 400 });
+  }
+  // Solo imágenes de noticias.unad.edu.co/images/ (no es un proxy abierto)
+  if (url.origin !== BASE || !url.pathname.startsWith('/images/') || !IMG_OK.test(url.pathname)) {
+    return new Response('No permitido', { status: 403 });
+  }
+  try {
+    const { tipo, cuerpo } = await obtenerBinario(url.href);
+    if (!tipo.startsWith('image/')) return new Response('No es una imagen', { status: 502 });
+    return new Response(cuerpo, {
+      headers: {
+        'Content-Type': tipo,
+        'Cache-Control': 'public, max-age=86400',
+        'Netlify-CDN-Cache-Control': 'public, s-maxage=604800, stale-while-revalidate=86400',
+      },
+    });
+  } catch {
+    return new Response('No se pudo obtener la imagen', { status: 502, headers: { 'Cache-Control': 'no-store' } });
+  }
+};
+
+export default async (req) => {
+  if (new URL(req.url).pathname === '/api/noticias/img') return servirImagen(req);
   try {
     const xml = await obtener(FEED);
 
@@ -128,6 +182,7 @@ export default async () => {
     if (!noticias.length) throw new Error('RSS sin noticias');
 
     await Promise.all(noticias.filter((n) => !n.img).map(async (n) => { n.img = await imagenDelArticulo(n.link); }));
+    for (const n of noticias) n.img = proxyImg(n.img);
 
     return Response.json(noticias, {
       headers: {
@@ -141,4 +196,4 @@ export default async () => {
   }
 };
 
-export const config = { path: '/api/noticias' };
+export const config = { path: ['/api/noticias', '/api/noticias/img'] };
