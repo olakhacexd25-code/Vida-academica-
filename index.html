@@ -1018,13 +1018,18 @@
   .sat-doc .k { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--naranja-oscuro); }
   .sat-doc .t { font-size: 15px; font-weight: 800; }
   .sat-doc .x { font-family: 'Source Serif 4', serif; font-size: 13px; color: var(--ink-2); line-height: 1.6; }
+  .sat-docs.two { grid-template-columns: repeat(2, 1fr); }
+  .sat-doc .go { margin-top: auto; padding-top: 8px; font-size: 13px; font-weight: 700; color: var(--azul); }
+  .sat-refs { margin-top: 44px; }
+  .sat-refs h3 { font-size: 20px; font-weight: 800; color: var(--ink); }
+  .sat-refs .desc { font-family: 'Source Serif 4', serif; font-size: 14px; color: var(--ink-2); margin: 6px 0 16px; line-height: 1.6; }
   .sat-doc details summary { cursor: pointer; font-size: 13px; font-weight: 700; color: var(--azul); }
   .sat-doc details ul { margin: 10px 0 0 16px; font-size: 12.5px; color: var(--ink-2); line-height: 1.6; }
   .sat-note { font-size: 12px; color: var(--ink-2); margin-top: 10px; line-height: 1.6; }
   .sat-error { text-align: center; color: var(--ink-2); font-size: 14px; padding: 30px; }
   @media (max-width: 900px) {
     .sat-tiles { grid-template-columns: repeat(2, 1fr); }
-    .sat-grid2, .sat-docs { grid-template-columns: 1fr; }
+    .sat-grid2, .sat-docs, .sat-docs.two { grid-template-columns: 1fr; }
     .sat-toolbar .sat-upd { margin-left: 0; width: 100%; }
     .sat-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
     .sat-scroll .sat-chart { min-width: 620px; }
@@ -1498,7 +1503,7 @@
       <p class="sat-error">Cargando resultados…</p>
     </div>
 
-    <div class="sat-docs reveal" style="margin-top: 8px;">
+    <div class="sat-docs two reveal" style="margin-top: 8px;">
       <a class="sat-doc" href="data/satisfaccion-cipas.csv" download>
         <span class="k">Datos abiertos</span>
         <span class="t">Resumen por periodo (CSV)</span>
@@ -1520,10 +1525,30 @@
           </ul>
         </details>
       </div>
-      <div class="sat-doc">
-        <span class="k">Próximamente</span>
-        <span class="t">Informes y documentos de análisis</span>
-        <span class="x">Aquí se publicarán los informes de satisfacción y los documentos relacionados con la evaluación de las CIPAS.</span>
+    </div>
+
+    <div class="sat-refs reveal">
+      <h3>Documentos de referencia</h3>
+      <p class="desc">Los documentos institucionales en los que se basa la gestión de la Vida Académica y de las CIPAS.</p>
+      <div class="sat-docs">
+        <a class="sat-doc" href="documentos/lineamientos-vida-academica-5.0.pdf" target="_blank" rel="noopener">
+          <span class="k">Lineamientos · V. 5 · 2025</span>
+          <span class="t">Lineamientos para la gestión de la Vida Académica hacia la UNAD 5.0</span>
+          <span class="x">Define las tipologías de CIPAS (Territoriales, PM/CC, H-Mediador y H-Estudiantes), los encuentros de fortalecimiento disciplinar y las cátedras, con sus procesos.</span>
+          <span class="go">Abrir PDF ↗</span>
+        </a>
+        <a class="sat-doc" href="https://academia.unad.edu.co/images/pap-solidario/PAP%20solidario%20v3.pdf" target="_blank" rel="noopener">
+          <span class="k">Proyecto institucional · V. 3.0</span>
+          <span class="t">Proyecto Académico Pedagógico Solidario (PAP Solidario)</span>
+          <span class="x">La carta de navegación de la UNAD: sus principios, políticas y metas, y el marco pedagógico de toda su gestión académica.</span>
+          <span class="go">Abrir en academia.unad.edu.co ↗</span>
+        </a>
+        <a class="sat-doc" href="https://repository.unad.edu.co/items/793092a8-f878-4ccd-83e3-58183cdc1dba" target="_blank" rel="noopener">
+          <span class="k">Modelo pedagógico · V. 5.0 · 2025</span>
+          <span class="t">Modelo Heutagógico Unadista Solidario (MHUS 5.0)</span>
+          <span class="x">El modelo que orienta la acción pedagógica de la UNAD, centrado en la autonomía y el aprendizaje autodirigido del estudiante.</span>
+          <span class="go">Ver en el Repositorio UNAD ↗</span>
+        </a>
       </div>
     </div>
   </div>
@@ -1958,14 +1983,14 @@
 </script>
 
 <script>
-  // Noticias automÃ¡ticas: trae las 3 mÃ¡s recientes de noticias.unad.edu.co vÃ­a /api/noticias.
-  // Si la funciÃ³n falla, se conservan las tarjetas fijas del HTML.
+  // Noticias automáticas: trae las 3 más recientes de noticias.unad.edu.co vía /api/noticias.
+  // Si la función falla, se conservan las tarjetas fijas del HTML.
   (function () {
     const grid = document.getElementById('news-grid');
     if (!grid || !window.fetch) return;
     const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     const tag = t => /congreso|encuentro|foro|premio|feria|semana|jornada|evento|sede/i.test(t) ? 'Eventos'
-                   : /programa|maestr|doctorad|matr[iÃ­]cula|inscripci|beca|curso|diplomado|acad[eÃ©]mic|estudiante/i.test(t) ? 'AcadÃ©mico'
+                   : /programa|maestr|doctorad|matr[ií]cula|inscripci|beca|curso|diplomado|acad[eé]mic|estudiante/i.test(t) ? 'Académico'
                    : 'Institucional';
     const fecha = d => new Date(d).toLocaleDateString('es-CO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Bogota' });
     fetch('/api/noticias')
