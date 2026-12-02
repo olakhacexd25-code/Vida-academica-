@@ -1,0 +1,9 @@
+{
+  "name": "generar-satisfaccion-cipas",
+  "private": true,
+  "type": "module",
+  "description": "Genera data/satisfaccion-cipas.json (solo agregados) desde el Excel de la encuesta",
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}

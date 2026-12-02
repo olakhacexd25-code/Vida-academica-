@@ -964,6 +964,72 @@
     }
     .nav-links.open .nav-cta { align-self: flex-start; }
   }
+
+  /* ── SATISFACCIÓN CIPAS ── */
+  #satisfaccion { background: var(--gris-claro); }
+  .sat-root {
+    --s1: #0057A8; --s2: #F4830A; --s3: #0a7c5c;
+    --ink: #0D1B2A; --ink-2: #5b6573; --grid: #e7e9ee; --axis: #c2c7d0; --surface: #fff;
+    font-variant-numeric: tabular-nums;
+  }
+  .sat-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 20px; font-size: 13px; color: var(--ink-2); }
+  .sat-toolbar label { font-weight: 700; color: var(--ink); }
+  .sat-toolbar select { font: inherit; font-size: 13px; font-weight: 600; padding: 7px 12px; border: 1px solid var(--gris-borde); border-radius: var(--radius-sm); background: #fff; color: var(--ink); }
+  .sat-toolbar .sat-upd { margin-left: auto; }
+  .sat-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 20px; }
+  .sat-tile { background: var(--surface); border-radius: var(--radius); padding: 20px 22px; box-shadow: var(--shadow); }
+  .sat-tile .lbl { font-size: 12px; font-weight: 700; color: var(--ink-2); line-height: 1.35; }
+  .sat-tile .val { font-size: 34px; font-weight: 800; color: var(--ink); margin-top: 6px; line-height: 1; }
+  .sat-tile .sub { font-size: 12px; color: var(--ink-2); margin-top: 8px; }
+  .sat-card { background: var(--surface); border-radius: var(--radius); padding: 24px 26px; box-shadow: var(--shadow); margin-bottom: 20px; }
+  .sat-card h3 { font-size: 17px; font-weight: 800; color: var(--ink); }
+  .sat-card .desc { font-family: 'Source Serif 4', serif; font-size: 14px; color: var(--ink-2); margin: 6px 0 16px; line-height: 1.6; }
+  .sat-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .sat-legend { display: flex; flex-wrap: wrap; gap: 18px; font-size: 12px; font-weight: 600; color: var(--ink-2); margin-bottom: 8px; }
+  .sat-legend i { display: inline-block; width: 18px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+  .sat-chart { position: relative; }
+  .sat-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .sat-chart text { font-family: 'Montserrat', sans-serif; }
+  .sat-tip { position: absolute; pointer-events: none; background: var(--azul-noche); color: #fff; font-size: 12px; line-height: 1.5; padding: 10px 12px; border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.18); opacity: 0; transition: opacity .12s; white-space: nowrap; z-index: 5; }
+  .sat-tip b { font-weight: 800; }
+  .sat-tip i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+  .sat-toggle { background: none; border: none; color: var(--azul); font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; padding: 8px 0 0; }
+  .sat-toggle:hover { color: var(--naranja-oscuro); }
+  .sat-table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 10px; }
+  .sat-table th, .sat-table td { padding: 8px 10px; text-align: right; border-bottom: 1px solid var(--grid); }
+  .sat-table th:first-child, .sat-table td:first-child { text-align: left; }
+  .sat-table th { font-size: 11px; font-weight: 700; color: var(--ink-2); text-transform: uppercase; letter-spacing: .5px; }
+  .sat-table .muted { color: var(--ink-2); }
+  .sat-years { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
+  .sat-year { border: 1px solid var(--gris-borde); border-radius: var(--radius-sm); padding: 16px 18px; }
+  .sat-year .y { font-size: 22px; font-weight: 900; color: var(--azul); }
+  .sat-year .m { font-size: 13px; color: var(--ink); margin-top: 6px; line-height: 1.7; }
+  .sat-year .d { font-size: 12px; font-weight: 700; margin-top: 6px; }
+  .sat-year.empty { border-style: dashed; color: var(--ink-2); display: flex; flex-direction: column; justify-content: center; }
+  .sat-year.empty .y { color: var(--ink-2); }
+  .sat-bars { list-style: none; }
+  .sat-bars li { display: grid; grid-template-columns: minmax(0, 1fr) 46px; gap: 4px 10px; align-items: center; margin-bottom: 10px; font-size: 13px; color: var(--ink); }
+  .sat-bars .bar { grid-column: 1 / -1; height: 8px; background: var(--grid); border-radius: 4px; overflow: hidden; }
+  .sat-bars .bar span { display: block; height: 100%; border-radius: 4px; }
+  .sat-bars .pct { text-align: right; font-weight: 700; }
+  .sat-docs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .sat-doc { background: var(--surface); border-radius: var(--radius); padding: 20px 22px; box-shadow: var(--shadow); text-decoration: none; color: var(--ink); display: flex; flex-direction: column; gap: 6px; }
+  a.sat-doc:hover { box-shadow: var(--shadow-hover); }
+  .sat-doc .k { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--naranja-oscuro); }
+  .sat-doc .t { font-size: 15px; font-weight: 800; }
+  .sat-doc .x { font-family: 'Source Serif 4', serif; font-size: 13px; color: var(--ink-2); line-height: 1.6; }
+  .sat-doc details summary { cursor: pointer; font-size: 13px; font-weight: 700; color: var(--azul); }
+  .sat-doc details ul { margin: 10px 0 0 16px; font-size: 12.5px; color: var(--ink-2); line-height: 1.6; }
+  .sat-note { font-size: 12px; color: var(--ink-2); margin-top: 10px; line-height: 1.6; }
+  .sat-error { text-align: center; color: var(--ink-2); font-size: 14px; padding: 30px; }
+  @media (max-width: 900px) {
+    .sat-tiles { grid-template-columns: repeat(2, 1fr); }
+    .sat-grid2, .sat-docs { grid-template-columns: 1fr; }
+    .sat-toolbar .sat-upd { margin-left: 0; width: 100%; }
+    .sat-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .sat-scroll .sat-chart { min-width: 620px; }
+    .sat-table th { white-space: nowrap; }
+  }
 </style>
 </head>
 <body>
@@ -984,6 +1050,7 @@
     <li><a href="#calendario">Calendario</a></li>
     <li><a href="#egresados">Egresados</a></li>
     <li><a href="#tutoriales">Tutoriales</a></li>
+    <li><a href="#satisfaccion">Satisfacción</a></li>
     <li><a href="#contacto" class="nav-cta">Contáctanos</a></li>
   </ul>
 </nav>
@@ -1418,6 +1485,50 @@
   </div>
 </section>
 
+<!-- SATISFACCIÓN CIPAS (datos: data/satisfaccion-cipas.json, generados con scripts/satisfaccion) -->
+<section id="satisfaccion">
+  <div class="section-inner sat-root">
+    <div class="section-header reveal">
+      <span class="section-tag">Resultados</span>
+      <h2 class="section-title">Satisfacción con las <span>CIPAS</span></h2>
+      <p class="section-sub">Lo que opinan los estudiantes que participan en las CIPAS, y cómo cambia su satisfacción de un periodo a otro y de un año a otro.</p>
+    </div>
+
+    <div id="sat-app">
+      <p class="sat-error">Cargando resultados…</p>
+    </div>
+
+    <div class="sat-docs reveal" style="margin-top: 8px;">
+      <a class="sat-doc" href="data/satisfaccion-cipas.csv" download>
+        <span class="k">Datos abiertos</span>
+        <span class="t">Resumen por periodo (CSV)</span>
+        <span class="x">Respuestas, porcentaje de satisfacción por pregunta, índice promedio y recomendación de cada periodo. Se abre en Excel.</span>
+      </a>
+      <div class="sat-doc">
+        <span class="k">Metodología</span>
+        <span class="t">Cómo se calculan los resultados</span>
+        <details>
+          <summary>Ver notas</summary>
+          <ul>
+            <li>Fuente: encuesta de satisfacción CIPAS en Microsoft Forms, aplicada por Vida Académica (VIACI).</li>
+            <li>Tres preguntas en escala de 1 a 5. El porcentaje de satisfacción cuenta las respuestas «De acuerdo» y «Totalmente de acuerdo».</li>
+            <li>El índice es el promedio de las tres preguntas (1 a 5).</li>
+            <li>El periodo es el que declara el estudiante. Las respuestas de enero a marzo de los periodos 16-04 y 16-05 se cuentan en el año en que empezó el periodo.</li>
+            <li>Los grupos con menos de 30 respuestas se marcan como muestra pequeña, y los de menos de 10 no se grafican.</li>
+            <li>Los comentarios abiertos se clasificaron por palabras clave: son una aproximación a las tendencias.</li>
+            <li>La página solo publica resultados agregados, nunca respuestas individuales ni datos personales.</li>
+          </ul>
+        </details>
+      </div>
+      <div class="sat-doc">
+        <span class="k">Próximamente</span>
+        <span class="t">Informes y documentos de análisis</span>
+        <span class="x">Aquí se publicarán los informes de satisfacción y los documentos relacionados con la evaluación de las CIPAS.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- CONTACTO -->
 <section id="contacto">
   <div class="section-inner">
@@ -1585,6 +1696,221 @@
       a.style.color = a.getAttribute('href') === '#' + current ? 'var(--amarillo)' : '';
     });
   });
+</script>
+
+<script>
+  // Satisfacción CIPAS: lee data/satisfaccion-cipas.json (solo agregados) y dibuja la sección.
+  (function () {
+    const app = document.getElementById('sat-app');
+    if (!app || !window.fetch) return;
+    const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const fmt = (v, d = 1) => v == null ? '—' : Number(v).toLocaleString('es-CO', { minimumFractionDigits: d, maximumFractionDigits: d });
+    const pct = v => v == null ? '—' : fmt(v) + ' %';
+    const media = r => [r.p1, r.p2, r.p3].filter(v => v != null).reduce((a, b, _, x) => a + b / x.length, 0);
+    const SERIES = [['p1', 'var(--s1)'], ['p2', 'var(--s2)'], ['p3', 'var(--s3)']];
+    const CORTO = { p1: 'Satisfacción general', p2: 'Expectativas', p3: 'Aprendizaje' };
+
+    fetch('data/satisfaccion-cipas.json')
+      .then(r => r.ok ? r.json() : Promise.reject(r.status))
+      .then(render)
+      .catch(() => { app.innerHTML = '<p class="sat-error">No se pudieron cargar los resultados en este momento.</p>'; });
+
+    function render(D) {
+      const P = D.porPeriodo;
+      const fechaAct = new Date(D.actualizado + 'T12:00:00').toLocaleDateString('es-CO', { day: 'numeric', month: 'long', year: 'numeric' });
+      app.innerHTML = `
+        <div class="sat-toolbar">
+          <label for="sat-filtro">Periodo</label>
+          <select id="sat-filtro">
+            <option value="">Todos los periodos</option>
+            ${P.map((p, i) => `<option value="${i}">${esc(p.clave)}${p.muestraPequena ? ' (muestra pequeña)' : ''}</option>`).join('')}
+          </select>
+          <span class="sat-upd">${D.total.toLocaleString('es-CO')} respuestas · actualizado el ${fechaAct}</span>
+        </div>
+        <div class="sat-tiles" id="sat-tiles"></div>
+
+        <div class="sat-card">
+          <h3>Periodo a periodo</h3>
+          <p class="desc">Porcentaje de estudiantes que respondieron «De acuerdo» o «Totalmente de acuerdo» en cada pregunta. El eje empieza en ${'{MIN}'} % para que se noten las diferencias.</p>
+          <div class="sat-legend">${SERIES.map(([k, c]) => `<span><i style="background:${c}"></i>${esc(D.preguntas[k])}</span>`).join('')}</div>
+          <div class="sat-scroll">
+            <div class="sat-chart" id="sat-linea"></div>
+            <div class="sat-chart" id="sat-n" style="margin-top:6px"></div>
+          </div>
+          <button class="sat-toggle" id="sat-tabla-btn" aria-expanded="false">Ver como tabla</button>
+          <div id="sat-tabla" hidden></div>
+        </div>
+
+        <div class="sat-card">
+          <h3>Año a año</h3>
+          <p class="desc">Resultado consolidado de cada año. La comparación con el año anterior aparece cuando hay datos de dos años o más.</p>
+          <div class="sat-years" id="sat-anios"></div>
+        </div>
+
+        <div class="sat-card">
+          <h3>Por tipología de CIPAS</h3>
+          <p class="desc">Satisfacción promedio de las tres preguntas en cada periodo. Solo se muestran grupos con 10 respuestas o más.</p>
+          <div style="overflow-x:auto" id="sat-tipo"></div>
+        </div>
+
+        <div class="sat-grid2">
+          <div class="sat-card"><h3>Lo que más les gustó</h3><p class="desc" id="sat-gusto-d"></p><ul class="sat-bars" id="sat-gusto"></ul></div>
+          <div class="sat-card"><h3>Lo que proponen mejorar</h3><p class="desc" id="sat-mejorar-d"></p><ul class="sat-bars" id="sat-mejorar"></ul></div>
+        </div>`;
+
+      const minEje = Math.min(90, Math.floor((Math.min(...P.flatMap(p => [p.p1, p.p2, p.p3])) - 3) / 5) * 5);
+      app.querySelector('.sat-card .desc').innerHTML = app.querySelector('.sat-card .desc').innerHTML.replace('{MIN}', minEje);
+
+      const sel = document.getElementById('sat-filtro');
+      const update = () => {
+        const i = sel.value === '' ? null : Number(sel.value);
+        tiles(i == null ? D.general : P[i], i == null ? D : P[i], i);
+        comentarios(i == null ? D : P[i], i == null ? D.general.n : P[i].n);
+        linea(P, minEje, i);
+      };
+      sel.addEventListener('change', update);
+      update();
+      barrasN(P);
+      tabla(P);
+      anios(D.porAnio);
+      tipologias(P);
+
+      const btn = document.getElementById('sat-tabla-btn');
+      btn.addEventListener('click', () => {
+        const t = document.getElementById('sat-tabla');
+        t.hidden = !t.hidden;
+        btn.setAttribute('aria-expanded', !t.hidden);
+        btn.textContent = t.hidden ? 'Ver como tabla' : 'Ocultar tabla';
+      });
+    }
+
+    function tiles(r, _, i) {
+      const pequeno = r.muestraPequena ? '<div class="sub">⚠ Muestra pequeña: interpretar con cautela</div>' : '';
+      document.getElementById('sat-tiles').innerHTML = [
+        ['Respuestas', r.n.toLocaleString('es-CO'), i == null ? 'Todas las encuestas' : 'En este periodo'],
+        ['Índice de satisfacción', fmt(r.indice, 2) + '<span style="font-size:16px;color:var(--ink-2)"> / 5</span>', 'Promedio de las tres preguntas'],
+        ['Satisfechos', pct(media(r)), '«De acuerdo» o «Totalmente de acuerdo»'],
+        ['Recomendarían las CIPAS', pct(r.recomienda), 'Respondieron que sí'],
+      ].map(([l, v, s]) => `<div class="sat-tile"><div class="lbl">${l}</div><div class="val">${v}</div><div class="sub">${s}</div>${pequeno}</div>`).join('');
+    }
+
+    // Posiciones X compartidas por la línea y las barras de respuestas
+    const W = 760, ML = 44, MR = 150;
+    const xPos = (n, k) => n === 1 ? ML + (W - ML - MR) / 2 : ML + k * (W - ML - MR) / (n - 1);
+
+    function linea(P, minEje, sel) {
+      const H = 280, MT = 16, MB = 48, n = P.length;
+      const y = v => MT + (100 - v) / (100 - minEje) * (H - MT - MB);
+      let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Porcentaje de satisfacción por periodo">`;
+      for (let t = minEje; t <= 100; t += 5) {
+        s += `<line x1="${ML}" x2="${W - MR + 10}" y1="${y(t)}" y2="${y(t)}" stroke="${t === minEje ? 'var(--axis)' : 'var(--grid)'}" stroke-width="1"/>`;
+        s += `<text x="${ML - 8}" y="${y(t) + 4}" text-anchor="end" font-size="11" fill="var(--ink-2)">${t} %</text>`;
+      }
+      if (sel != null) s += `<rect x="${xPos(n, sel) - 22}" y="${MT - 6}" width="44" height="${H - MT - MB + 6}" rx="6" fill="rgba(0,87,168,0.07)"/>`;
+      // etiquetas de periodo y año
+      let anioPrev = null;
+      P.forEach((p, k) => {
+        s += `<text x="${xPos(n, k)}" y="${H - MB + 18}" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">${esc(p.periodo)}</text>`;
+        if (p.anio !== anioPrev) { s += `<text x="${xPos(n, k)}" y="${H - MB + 36}" text-anchor="middle" font-size="11" fill="var(--ink-2)">${p.anio}</text>`; anioPrev = p.anio; }
+      });
+      // series
+      SERIES.forEach(([key, c]) => {
+        const pts = P.map((p, k) => [xPos(n, k), y(p[key])]);
+        if (n > 1) s += `<polyline points="${pts.map(p => p.join(',')).join(' ')}" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+        pts.forEach(([px, py], k) => {
+          s += P[k].muestraPequena
+            ? `<circle cx="${px}" cy="${py}" r="4" fill="var(--surface)" stroke="${c}" stroke-width="2"/>`
+            : `<circle cx="${px}" cy="${py}" r="4" fill="${c}" stroke="var(--surface)" stroke-width="2"/>`;
+        });
+      });
+      // etiquetas directas al final, separadas para que no se monten
+      const last = P[n - 1];
+      const labs = SERIES.map(([key]) => ({ key, y: y(last[key]) })).sort((a, b) => a.y - b.y);
+      for (let i = 1; i < labs.length; i++) if (labs[i].y - labs[i - 1].y < 15) labs[i].y = labs[i - 1].y + 15;
+      labs.forEach(l => { s += `<text x="${xPos(n, n - 1) + 12}" y="${l.y + 4}" font-size="11" fill="var(--ink)"><tspan font-weight="700">${fmt(last[l.key])} %</tspan> ${CORTO[l.key]}</text>`; });
+      // zonas de hover
+      P.forEach((p, k) => { s += `<rect class="hit" data-k="${k}" x="${xPos(n, k) - 30}" y="0" width="60" height="${H - MB + 40}" fill="transparent"/>`; });
+      s += `<line id="sat-cross" x1="0" x2="0" y1="${MT}" y2="${H - MB}" stroke="var(--axis)" stroke-width="1" stroke-dasharray="3 3" visibility="hidden"/></svg><div class="sat-tip"></div>`;
+      const box = document.getElementById('sat-linea');
+      box.innerHTML = s;
+      const tip = box.querySelector('.sat-tip'), cross = box.querySelector('#sat-cross');
+      box.querySelectorAll('.hit').forEach(h => {
+        h.addEventListener('mouseenter', () => {
+          const p = P[h.dataset.k], x = xPos(n, +h.dataset.k);
+          cross.setAttribute('x1', x); cross.setAttribute('x2', x); cross.setAttribute('visibility', 'visible');
+          tip.innerHTML = `<b>${esc(p.clave)}</b> · ${p.n.toLocaleString('es-CO')} respuestas${p.muestraPequena ? ' (muestra pequeña)' : ''}<br>` +
+            SERIES.map(([k, c]) => `<i style="background:${c}"></i>${CORTO[k]}: <b>${pct(p[k])}</b>`).join('<br>') +
+            `<br>Índice: <b>${fmt(p.indice, 2)}</b> / 5 · Recomiendan: <b>${pct(p.recomienda)}</b>`;
+          const bw = box.clientWidth, px = x / W * bw;
+          tip.style.left = Math.min(Math.max(px - 120, 0), bw - 250) + 'px';
+          tip.style.top = '4px'; tip.style.opacity = 1;
+        });
+        h.addEventListener('mouseleave', () => { tip.style.opacity = 0; cross.setAttribute('visibility', 'hidden'); });
+      });
+    }
+
+    function barrasN(P) {
+      const H = 70, n = P.length, max = Math.max(...P.map(p => p.n));
+      let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Respuestas por periodo"><text x="${ML - 8}" y="12" text-anchor="end" font-size="10" fill="var(--ink-2)">Resp.</text>`;
+      P.forEach((p, k) => {
+        const h = Math.max(2, p.n / max * (H - 22)), x = xPos(n, k);
+        s += `<rect x="${x - 14}" y="${H - 4 - h}" width="28" height="${h}" rx="4" fill="${p.muestraPequena ? 'var(--axis)' : '#9dbde0'}"/>`;
+        s += `<text x="${x + 20}" y="${H - 6}" font-size="10.5" fill="var(--ink-2)">${p.n.toLocaleString('es-CO')}</text>`;
+      });
+      s += `<line x1="${ML}" x2="${W - MR + 10}" y1="${H - 4}" y2="${H - 4}" stroke="var(--axis)"/></svg>`;
+      document.getElementById('sat-n').innerHTML = s;
+    }
+
+    function tabla(P) {
+      document.getElementById('sat-tabla').innerHTML = `<div style="overflow-x:auto"><table class="sat-table">
+        <thead><tr><th>Periodo</th><th>Respuestas</th><th>Satisfacción general</th><th>Expectativas</th><th>Aprendizaje</th><th>Índice (1-5)</th><th>Recomiendan</th></tr></thead>
+        <tbody>${P.map(p => `<tr><td>${esc(p.clave)}${p.muestraPequena ? ' <span class="muted">*</span>' : ''}</td><td>${p.n.toLocaleString('es-CO')}</td><td>${pct(p.p1)}</td><td>${pct(p.p2)}</td><td>${pct(p.p3)}</td><td>${fmt(p.indice, 2)}</td><td>${pct(p.recomienda)}</td></tr>`).join('')}</tbody>
+      </table>${P.some(p => p.muestraPequena) ? '<p class="sat-note">* Menos de 30 respuestas: interpretar con cautela.</p>' : ''}</div>`;
+    }
+
+    function anios(A) {
+      const cards = A.map((a, i) => {
+        const prev = A[i - 1];
+        let d = '<div class="d" style="color:var(--ink-2)">Primer año con datos</div>';
+        if (prev) {
+          const dv = media(a) - media(prev);
+          const sym = dv > 0.05 ? '▲' : dv < -0.05 ? '▼' : '■';
+          const col = dv > 0.05 ? '#006c10' : dv < -0.05 ? '#c0392b' : 'var(--ink-2)';
+          d = `<div class="d" style="color:${col}">${sym} ${dv > 0 ? '+' : ''}${fmt(dv)} puntos frente a ${prev.anio}</div>`;
+        }
+        return `<div class="sat-year"><div class="y">${a.anio}</div><div class="m"><b>${pct(media(a))}</b> satisfechos<br>Índice <b>${fmt(a.indice, 2)}</b> / 5<br>${a.n.toLocaleString('es-CO')} respuestas · ${a.periodos} periodo${a.periodos === 1 ? '' : 's'}</div>${d}</div>`;
+      });
+      const sig = A.length ? A[A.length - 1].anio + 1 : new Date().getFullYear();
+      cards.push(`<div class="sat-year empty"><div class="y">${sig}</div><div class="m">Se agregará cuando se carguen las encuestas de ${sig}.</div></div>`);
+      document.getElementById('sat-anios').innerHTML = cards.join('');
+    }
+
+    function tipologias(P) {
+      const tipos = [...new Set(P.flatMap(p => p.tipologias.map(t => t.tipologia)))].filter(t => t !== 'Sin dato');
+      document.getElementById('sat-tipo').innerHTML = `<table class="sat-table">
+        <thead><tr><th>Tipología</th>${P.map(p => `<th>${esc(p.clave)}</th>`).join('')}</tr></thead>
+        <tbody>${tipos.map(t => `<tr><td>${esc(t)}</td>${P.map(p => {
+          const r = p.tipologias.find(x => x.tipologia === t);
+          return r ? `<td title="${r.n} respuestas">${pct(media(r))}${r.muestraPequena ? ' <span class="muted">*</span>' : ''}<br><span class="muted" style="font-size:11px">${r.n.toLocaleString('es-CO')} resp.</span></td>` : '<td class="muted">—</td>';
+        }).join('')}</tr>`).join('')}</tbody>
+      </table><p class="sat-note">* Menos de 30 respuestas: interpretar con cautela. — Sin datos suficientes en ese periodo.</p>`;
+    }
+
+    function comentarios(r, n) {
+      const SIN = 'Ninguna sugerencia / todo bien';
+      const lista = (items, color) => items.slice(0, 6).map(c => {
+        const v = 100 * c.n / n;
+        return `<li><span>${esc(c.categoria)}</span><span class="pct">${fmt(v, 0)} %</span><div class="bar"><span style="width:${Math.max(v, 1)}%;background:${color}"></span></div></li>`;
+      }).join('');
+      document.getElementById('sat-gusto').innerHTML = lista(r.gusto, 'var(--s1)');
+      document.getElementById('sat-gusto-d').textContent = 'Temas más mencionados en la pregunta abierta, como porcentaje de quienes respondieron la encuesta.';
+      const sinSug = r.mejorar.find(c => c.categoria === SIN);
+      document.getElementById('sat-mejorar').innerHTML = lista(r.mejorar.filter(c => c.categoria !== SIN), 'var(--s2)');
+      document.getElementById('sat-mejorar-d').textContent = sinSug
+        ? `El ${fmt(100 * sinSug.n / n, 0)} % no propuso cambios. Entre quienes sí lo hicieron, estos son los temas más frecuentes:`
+        : 'Temas más mencionados en la pregunta abierta.';
+    }
+  })();
 </script>
 
 <script>
