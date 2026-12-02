@@ -35,7 +35,8 @@ const PERIODOS = ["16-01", "16-02", "8-03", "16-04", "16-05", "8-06"]; // orden 
 
 // --- Año académico de cada respuesta -------------------------------------
 // Año de la fecha de respuesta; si el periodo es de segundo semestre (16-04,
-// 16-05) y se respondió entre enero y marzo, pertenece al año anterior.
+// 16-05) y se respondió en enero, pertenece al año anterior (el 16-05 cierra en
+// enero). De febrero en adelante se deja en su año: suele ser un periodo mal marcado.
 // Fechas inválidas: año más frecuente de su misma exportación.
 const fecha = v => (typeof v === "number" && v > 3000 ? XLSX.SSF.parse_date_code(v) : null);
 const modaPorFuente = {};
@@ -52,7 +53,7 @@ const anioDe = f => {
     const m = modaPorFuente[f["Fuente"]] || {};
     return Number(Object.keys(m).sort((a, b) => m[b] - m[a])[0]) || null;
   }
-  if (d.m <= 3 && (p === "16-04" || p === "16-05")) return d.y - 1;
+  if (d.m === 1 && (p === "16-04" || p === "16-05")) return d.y - 1;
   return d.y;
 };
 

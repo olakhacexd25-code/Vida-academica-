@@ -8,102 +8,102 @@
   "p3": "Aprendizaje significativo"
  },
  "minMuestra": 30,
- "total": 3366,
+ "total": 53598,
  "excluidas": 1,
  "general": {
-  "n": 3366,
-  "p1": 95.1,
-  "p2": 94.2,
-  "p3": 94.7,
-  "indice": 4.63,
+  "n": 53598,
+  "p1": 96,
+  "p2": 95.6,
+  "p3": 95.8,
+  "indice": 4.66,
   "recomienda": 98.7,
   "muestraPequena": false
  },
  "gusto": [
   {
    "categoria": "Explicación y claridad",
-   "n": 965
-  },
-  {
-   "categoria": "Aprendizaje y conocimientos nuevos",
-   "n": 493
-  },
-  {
-   "categoria": "Docente / tutor",
-   "n": 431
+   "n": 15011
   },
   {
    "categoria": "Interacción y participación",
-   "n": 381
+   "n": 7273
+  },
+  {
+   "categoria": "Aprendizaje y conocimientos nuevos",
+   "n": 6906
+  },
+  {
+   "categoria": "Docente / tutor",
+   "n": 6344
   },
   {
    "categoria": "Dinámica y actividades",
-   "n": 364
+   "n": 5562
   },
   {
    "categoria": "Valoración general positiva",
-   "n": 176
+   "n": 3440
   },
   {
    "categoria": "Resolución de dudas y acompañamiento",
-   "n": 111
+   "n": 1323
   },
   {
    "categoria": "Recursos y material",
-   "n": 21
+   "n": 258
   },
   {
    "categoria": "Organización, puntualidad y flexibilidad",
-   "n": 14
+   "n": 193
   }
  ],
  "mejorar": [
   {
    "categoria": "Ninguna sugerencia / todo bien",
-   "n": 1808
+   "n": 30332
   },
   {
    "categoria": "Interacción y participación",
-   "n": 368
+   "n": 5098
   },
   {
    "categoria": "Conectividad, plataforma y aspectos técnicos",
-   "n": 214
+   "n": 3129
   },
   {
    "categoria": "Horarios y programación",
-   "n": 195
-  },
-  {
-   "categoria": "Duración y tiempo de las sesiones",
-   "n": 139
+   "n": 2265
   },
   {
    "categoria": "Práctica, ejemplos y profundidad de contenidos",
-   "n": 126
+   "n": 2232
+  },
+  {
+   "categoria": "Duración y tiempo de las sesiones",
+   "n": 1900
   },
   {
    "categoria": "Difusión, convocatoria e información",
-   "n": 52
+   "n": 725
   },
   {
    "categoria": "Más sesiones / frecuencia",
-   "n": 42
+   "n": 568
   },
   {
    "categoria": "Grabaciones y material de apoyo",
-   "n": 28
+   "n": 447
   }
  ],
  "porAnio": [
   {
    "anio": 2024,
    "periodos": 5,
-   "n": 3365,
-   "p1": 95.1,
-   "p2": 94.2,
-   "p3": 94.7,
-   "indice": 4.63,
+   "n": 53597,
+   "p1": 96,
+   "p2": 95.6,
+   "p3": 95.8,
+   "indice": 4.66,
    "recomienda": 98.7,
    "muestraPequena": false
   }
@@ -113,97 +113,139 @@
    "anio": 2024,
    "periodo": "16-01",
    "clave": "2024 · 16-01",
-   "n": 65,
-   "p1": 92.3,
-   "p2": 92.3,
-   "p3": 92.3,
-   "indice": 4.52,
-   "recomienda": 98.5,
+   "n": 29055,
+   "p1": 96.2,
+   "p2": 95.7,
+   "p3": 96,
+   "indice": 4.69,
+   "recomienda": 98.8,
    "muestraPequena": false,
    "tipologias": [
     {
-     "tipologia": "Dinamizadas por docentes",
-     "n": 30,
-     "p1": 90,
-     "p2": 90,
-     "p3": 90,
-     "indice": 4.44,
-     "recomienda": 100,
+     "tipologia": "PM/CC",
+     "n": 15109,
+     "p1": 96.5,
+     "p2": 96.1,
+     "p3": 96.4,
+     "indice": 4.69,
+     "recomienda": 99,
      "muestraPequena": false
     },
     {
-     "tipologia": "PM/CC",
-     "n": 28,
-     "p1": 96.4,
-     "p2": 96.4,
-     "p3": 96.4,
-     "indice": 4.63,
-     "recomienda": 100,
-     "muestraPequena": true
+     "tipologia": "Dinamizadas por docentes",
+     "n": 11794,
+     "p1": 96,
+     "p2": 95.5,
+     "p3": 95.8,
+     "indice": 4.69,
+     "recomienda": 98.7,
+     "muestraPequena": false
+    },
+    {
+     "tipologia": "Territorial SISSU - ICI",
+     "n": 834,
+     "p1": 94,
+     "p2": 94,
+     "p3": 94.6,
+     "indice": 4.6,
+     "recomienda": 97.7,
+     "muestraPequena": false
+    },
+    {
+     "tipologia": "Sin dato",
+     "n": 766,
+     "p1": 94.1,
+     "p2": 93.6,
+     "p3": 93.9,
+     "indice": 4.62,
+     "recomienda": 98.6,
+     "muestraPequena": false
+    },
+    {
+     "tipologia": "Dinamizadas por estudiantes",
+     "n": 552,
+     "p1": 96,
+     "p2": 94.7,
+     "p3": 94.9,
+     "indice": 4.67,
+     "recomienda": 97.8,
+     "muestraPequena": false
     }
    ],
    "gusto": [
     {
      "categoria": "Explicación y claridad",
-     "n": 20
-    },
-    {
-     "categoria": "Aprendizaje y conocimientos nuevos",
-     "n": 11
+     "n": 8615
     },
     {
      "categoria": "Interacción y participación",
-     "n": 9
+     "n": 3841
     },
     {
-     "categoria": "Dinámica y actividades",
-     "n": 6
+     "categoria": "Aprendizaje y conocimientos nuevos",
+     "n": 3531
     },
     {
      "categoria": "Docente / tutor",
-     "n": 6
+     "n": 3459
+    },
+    {
+     "categoria": "Dinámica y actividades",
+     "n": 2912
     },
     {
      "categoria": "Valoración general positiva",
-     "n": 5
+     "n": 1913
     },
     {
      "categoria": "Resolución de dudas y acompañamiento",
-     "n": 2
+     "n": 723
+    },
+    {
+     "categoria": "Recursos y material",
+     "n": 141
+    },
+    {
+     "categoria": "Organización, puntualidad y flexibilidad",
+     "n": 103
     }
    ],
    "mejorar": [
     {
      "categoria": "Ninguna sugerencia / todo bien",
-     "n": 37
-    },
-    {
-     "categoria": "Conectividad, plataforma y aspectos técnicos",
-     "n": 7
-    },
-    {
-     "categoria": "Horarios y programación",
-     "n": 4
-    },
-    {
-     "categoria": "Duración y tiempo de las sesiones",
-     "n": 3
-    },
-    {
-     "categoria": "Práctica, ejemplos y profundidad de contenidos",
-     "n": 2
-    },
-    {
-     "categoria": "Difusión, convocatoria e información",
-     "n": 2
+     "n": 16168
     },
     {
      "categoria": "Interacción y participación",
-     "n": 1
+     "n": 2801
+    },
+    {
+     "categoria": "Conectividad, plataforma y aspectos técnicos",
+     "n": 1724
+    },
+    {
+     "categoria": "Práctica, ejemplos y profundidad de contenidos",
+     "n": 1368
+    },
+    {
+     "categoria": "Horarios y programación",
+     "n": 1115
+    },
+    {
+     "categoria": "Duración y tiempo de las sesiones",
+     "n": 1036
+    },
+    {
+     "categoria": "Difusión, convocatoria e información",
+     "n": 406
+    },
+    {
+     "categoria": "Más sesiones / frecuencia",
+     "n": 295
     },
     {
      "categoria": "Grabaciones y material de apoyo",
-     "n": 1
+     "n": 264
     }
    ]
   },
@@ -211,139 +253,139 @@
    "anio": 2024,
    "periodo": "16-02",
    "clave": "2024 · 16-02",
-   "n": 2294,
-   "p1": 94.3,
-   "p2": 93.3,
-   "p3": 94,
-   "indice": 4.6,
-   "recomienda": 98.7,
+   "n": 8289,
+   "p1": 95.3,
+   "p2": 94.8,
+   "p3": 95,
+   "indice": 4.64,
+   "recomienda": 98.6,
    "muestraPequena": false,
    "tipologias": [
     {
      "tipologia": "PM/CC",
-     "n": 1281,
-     "p1": 95.9,
-     "p2": 95.7,
-     "p3": 95.8,
-     "indice": 4.66,
+     "n": 3924,
+     "p1": 96.2,
+     "p2": 95.9,
+     "p3": 95.9,
+     "indice": 4.67,
      "recomienda": 99,
      "muestraPequena": false
     },
     {
      "tipologia": "Dinamizadas por docentes",
-     "n": 868,
-     "p1": 92.4,
-     "p2": 90.8,
-     "p3": 92.3,
-     "indice": 4.52,
-     "recomienda": 98.7,
+     "n": 3739,
+     "p1": 94.9,
+     "p2": 94,
+     "p3": 94.7,
+     "indice": 4.63,
+     "recomienda": 98.3,
      "muestraPequena": false
     },
     {
      "tipologia": "Sin dato",
-     "n": 69,
-     "p1": 91.3,
-     "p2": 87,
-     "p3": 88.4,
-     "indice": 4.49,
-     "recomienda": 98.6,
+     "n": 274,
+     "p1": 95.6,
+     "p2": 93.8,
+     "p3": 93.8,
+     "indice": 4.65,
+     "recomienda": 98.2,
      "muestraPequena": false
     },
     {
      "tipologia": "Territorial SISSU - ICI",
-     "n": 50,
-     "p1": 92,
-     "p2": 88,
-     "p3": 88,
-     "indice": 4.55,
-     "recomienda": 96,
+     "n": 226,
+     "p1": 89.8,
+     "p2": 88.9,
+     "p3": 88.9,
+     "indice": 4.46,
+     "recomienda": 97.3,
      "muestraPequena": false
     },
     {
      "tipologia": "Dinamizadas por estudiantes",
-     "n": 26,
-     "p1": 92.3,
-     "p2": 88.5,
-     "p3": 92.3,
-     "indice": 4.5,
-     "recomienda": 92.3,
-     "muestraPequena": true
+     "n": 126,
+     "p1": 92.9,
+     "p2": 92.1,
+     "p3": 93.7,
+     "indice": 4.57,
+     "recomienda": 96,
+     "muestraPequena": false
     }
    ],
    "gusto": [
     {
      "categoria": "Explicación y claridad",
-     "n": 656
-    },
-    {
-     "categoria": "Aprendizaje y conocimientos nuevos",
-     "n": 348
-    },
-    {
-     "categoria": "Dinámica y actividades",
-     "n": 272
-    },
-    {
-     "categoria": "Docente / tutor",
-     "n": 265
+     "n": 2138
     },
     {
      "categoria": "Interacción y participación",
-     "n": 257
+     "n": 1172
+    },
+    {
+     "categoria": "Aprendizaje y conocimientos nuevos",
+     "n": 1054
+    },
+    {
+     "categoria": "Docente / tutor",
+     "n": 998
+    },
+    {
+     "categoria": "Dinámica y actividades",
+     "n": 917
     },
     {
      "categoria": "Valoración general positiva",
-     "n": 122
+     "n": 564
     },
     {
      "categoria": "Resolución de dudas y acompañamiento",
-     "n": 75
+     "n": 233
     },
     {
      "categoria": "Recursos y material",
-     "n": 16
+     "n": 42
     },
     {
      "categoria": "Organización, puntualidad y flexibilidad",
-     "n": 12
+     "n": 26
     }
    ],
    "mejorar": [
     {
      "categoria": "Ninguna sugerencia / todo bien",
-     "n": 1209
+     "n": 4697
     },
     {
      "categoria": "Interacción y participación",
-     "n": 260
+     "n": 832
     },
     {
      "categoria": "Conectividad, plataforma y aspectos técnicos",
-     "n": 159
+     "n": 474
     },
     {
      "categoria": "Horarios y programación",
-     "n": 123
+     "n": 368
     },
     {
      "categoria": "Duración y tiempo de las sesiones",
-     "n": 93
+     "n": 287
     },
     {
      "categoria": "Práctica, ejemplos y profundidad de contenidos",
-     "n": 90
+     "n": 278
     },
     {
      "categoria": "Difusión, convocatoria e información",
-     "n": 36
+     "n": 121
     },
     {
      "categoria": "Más sesiones / frecuencia",
-     "n": 26
+     "n": 100
     },
     {
      "categoria": "Grabaciones y material de apoyo",
-     "n": 21
+     "n": 66
     }
    ]
   },
@@ -351,111 +393,135 @@
    "anio": 2024,
    "periodo": "8-03",
    "clave": "2024 · 8-03",
-   "n": 275,
-   "p1": 97.8,
-   "p2": 98.2,
-   "p3": 97.8,
-   "indice": 4.8,
-   "recomienda": 98.9,
+   "n": 924,
+   "p1": 97.4,
+   "p2": 96.6,
+   "p3": 97,
+   "indice": 4.75,
+   "recomienda": 98.8,
    "muestraPequena": false,
    "tipologias": [
     {
-     "tipologia": "PM/CC",
-     "n": 165,
-     "p1": 99.4,
-     "p2": 99.4,
-     "p3": 99.4,
-     "indice": 4.86,
-     "recomienda": 100,
+     "tipologia": "Dinamizadas por docentes",
+     "n": 477,
+     "p1": 96.6,
+     "p2": 96.2,
+     "p3": 96.9,
+     "indice": 4.73,
+     "recomienda": 98.7,
      "muestraPequena": false
     },
     {
-     "tipologia": "Dinamizadas por docentes",
-     "n": 93,
-     "p1": 95.7,
-     "p2": 96.8,
-     "p3": 95.7,
-     "indice": 4.72,
-     "recomienda": 97.8,
+     "tipologia": "PM/CC",
+     "n": 382,
+     "p1": 98.7,
+     "p2": 97.9,
+     "p3": 97.6,
+     "indice": 4.79,
+     "recomienda": 99.2,
      "muestraPequena": false
     },
     {
      "tipologia": "Sin dato",
-     "n": 11,
-     "p1": 90.9,
-     "p2": 90.9,
-     "p3": 90.9,
+     "n": 34,
+     "p1": 94.1,
+     "p2": 91.2,
+     "p3": 94.1,
+     "indice": 4.67,
+     "recomienda": 97.1,
+     "muestraPequena": false
+    },
+    {
+     "tipologia": "Territorial SISSU - ICI",
+     "n": 19,
+     "p1": 100,
+     "p2": 100,
+     "p3": 100,
      "indice": 4.7,
-     "recomienda": 90.9,
+     "recomienda": 94.7,
+     "muestraPequena": true
+    },
+    {
+     "tipologia": "Dinamizadas por estudiantes",
+     "n": 12,
+     "p1": 91.7,
+     "p2": 83.3,
+     "p3": 83.3,
+     "indice": 4.22,
+     "recomienda": 100,
      "muestraPequena": true
     }
    ],
    "gusto": [
     {
      "categoria": "Explicación y claridad",
-     "n": 85
-    },
-    {
-     "categoria": "Docente / tutor",
-     "n": 48
+     "n": 227
     },
     {
      "categoria": "Interacción y participación",
-     "n": 35
+     "n": 145
+    },
+    {
+     "categoria": "Docente / tutor",
+     "n": 139
     },
     {
      "categoria": "Aprendizaje y conocimientos nuevos",
-     "n": 27
+     "n": 132
     },
     {
      "categoria": "Dinámica y actividades",
-     "n": 24
+     "n": 68
     },
     {
      "categoria": "Valoración general positiva",
-     "n": 14
+     "n": 57
     },
     {
      "categoria": "Resolución de dudas y acompañamiento",
-     "n": 11
+     "n": 24
     },
     {
      "categoria": "Recursos y material",
-     "n": 2
+     "n": 6
     }
    ],
    "mejorar": [
     {
      "categoria": "Ninguna sugerencia / todo bien",
-     "n": 164
+     "n": 510
     },
     {
      "categoria": "Interacción y participación",
-     "n": 25
+     "n": 104
     },
     {
      "categoria": "Horarios y programación",
-     "n": 19
-    },
-    {
-     "categoria": "Práctica, ejemplos y profundidad de contenidos",
-     "n": 12
-    },
-    {
-     "categoria": "Duración y tiempo de las sesiones",
-     "n": 8
+     "n": 64
     },
     {
      "categoria": "Conectividad, plataforma y aspectos técnicos",
-     "n": 7
+     "n": 36
+    },
+    {
+     "categoria": "Práctica, ejemplos y profundidad de contenidos",
+     "n": 34
+    },
+    {
+     "categoria": "Duración y tiempo de las sesiones",
+     "n": 25
     },
     {
      "categoria": "Más sesiones / frecuencia",
-     "n": 6
+     "n": 25
+    },
+    {
+     "categoria": "Difusión, convocatoria e información",
+     "n": 11
     },
     {
      "categoria": "Grabaciones y material de apoyo",
-     "n": 2
+     "n": 6
     }
    ]
   },
@@ -463,101 +529,139 @@
    "anio": 2024,
    "periodo": "16-04",
    "clave": "2024 · 16-04",
-   "n": 109,
-   "p1": 94.5,
-   "p2": 93.6,
-   "p3": 92.7,
-   "indice": 4.58,
-   "recomienda": 100,
+   "n": 14314,
+   "p1": 96.1,
+   "p2": 95.7,
+   "p3": 95.9,
+   "indice": 4.63,
+   "recomienda": 98.8,
    "muestraPequena": false,
    "tipologias": [
     {
      "tipologia": "PM/CC",
-     "n": 55,
-     "p1": 92.7,
-     "p2": 90.9,
-     "p3": 89.1,
-     "indice": 4.51,
-     "recomienda": 100,
+     "n": 7547,
+     "p1": 96.2,
+     "p2": 95.8,
+     "p3": 96.1,
+     "indice": 4.63,
+     "recomienda": 99.1,
      "muestraPequena": false
     },
     {
      "tipologia": "Dinamizadas por docentes",
-     "n": 50,
-     "p1": 98,
-     "p2": 98,
-     "p3": 98,
-     "indice": 4.7,
-     "recomienda": 100,
+     "n": 5624,
+     "p1": 96.2,
+     "p2": 95.8,
+     "p3": 95.8,
+     "indice": 4.63,
+     "recomienda": 98.4,
+     "muestraPequena": false
+    },
+    {
+     "tipologia": "Territorial SISSU - ICI",
+     "n": 644,
+     "p1": 95.2,
+     "p2": 95.2,
+     "p3": 95.8,
+     "indice": 4.57,
+     "recomienda": 97.7,
+     "muestraPequena": false
+    },
+    {
+     "tipologia": "Sin dato",
+     "n": 340,
+     "p1": 93.8,
+     "p2": 93.8,
+     "p3": 95,
+     "indice": 4.55,
+     "recomienda": 99.4,
+     "muestraPequena": false
+    },
+    {
+     "tipologia": "Dinamizadas por estudiantes",
+     "n": 159,
+     "p1": 96.9,
+     "p2": 96.2,
+     "p3": 95.6,
+     "indice": 4.57,
+     "recomienda": 98.1,
      "muestraPequena": false
     }
    ],
    "gusto": [
     {
      "categoria": "Explicación y claridad",
-     "n": 34
+     "n": 3758
     },
     {
      "categoria": "Aprendizaje y conocimientos nuevos",
-     "n": 16
+     "n": 2060
     },
     {
      "categoria": "Interacción y participación",
-     "n": 14
+     "n": 2000
     },
     {
      "categoria": "Docente / tutor",
-     "n": 12
+     "n": 1581
     },
     {
      "categoria": "Dinámica y actividades",
-     "n": 10
-    },
-    {
-     "categoria": "Resolución de dudas y acompañamiento",
-     "n": 6
+     "n": 1577
     },
     {
      "categoria": "Valoración general positiva",
-     "n": 3
+     "n": 848
+    },
+    {
+     "categoria": "Resolución de dudas y acompañamiento",
+     "n": 317
+    },
+    {
+     "categoria": "Recursos y material",
+     "n": 62
+    },
+    {
+     "categoria": "Organización, puntualidad y flexibilidad",
+     "n": 59
     }
    ],
    "mejorar": [
     {
      "categoria": "Ninguna sugerencia / todo bien",
-     "n": 51
+     "n": 8402
     },
     {
      "categoria": "Interacción y participación",
-     "n": 11
-    },
-    {
-     "categoria": "Duración y tiempo de las sesiones",
-     "n": 11
+     "n": 1250
     },
     {
      "categoria": "Conectividad, plataforma y aspectos técnicos",
-     "n": 8
+     "n": 846
     },
     {
      "categoria": "Horarios y programación",
-     "n": 8
+     "n": 662
     },
     {
      "categoria": "Práctica, ejemplos y profundidad de contenidos",
-     "n": 5
+     "n": 518
     },
     {
-     "categoria": "Grabaciones y material de apoyo",
-     "n": 4
+     "categoria": "Duración y tiempo de las sesiones",
+     "n": 513
     },
     {
      "categoria": "Difusión, convocatoria e información",
-     "n": 2
+     "n": 167
     },
     {
      "categoria": "Más sesiones / frecuencia",
-     "n": 1
+     "n": 136
+    },
+    {
+     "categoria": "Grabaciones y material de apoyo",
+     "n": 105
     }
    ]
   },
@@ -565,125 +669,139 @@
    "anio": 2024,
    "periodo": "16-05",
    "clave": "2024 · 16-05",
-   "n": 622,
-   "p1": 97.1,
-   "p2": 96,
-   "p3": 96.5,
-   "indice": 4.69,
-   "recomienda": 98.2,
+   "n": 1015,
+   "p1": 95.6,
+   "p2": 95,
+   "p3": 95.4,
+   "indice": 4.62,
+   "recomienda": 97.6,
    "muestraPequena": false,
    "tipologias": [
     {
      "tipologia": "PM/CC",
-     "n": 374,
-     "p1": 97.6,
-     "p2": 96.5,
-     "p3": 97.3,
-     "indice": 4.69,
-     "recomienda": 98.9,
+     "n": 557,
+     "p1": 96.9,
+     "p2": 96.6,
+     "p3": 96.9,
+     "indice": 4.67,
+     "recomienda": 98.4,
      "muestraPequena": false
     },
     {
      "tipologia": "Dinamizadas por docentes",
-     "n": 198,
-     "p1": 98,
-     "p2": 97,
-     "p3": 96.5,
-     "indice": 4.74,
-     "recomienda": 97,
+     "n": 363,
+     "p1": 94.8,
+     "p2": 93.9,
+     "p3": 94.2,
+     "indice": 4.6,
+     "recomienda": 96.4,
      "muestraPequena": false
     },
     {
      "tipologia": "Sin dato",
-     "n": 28,
-     "p1": 89.3,
-     "p2": 89.3,
-     "p3": 89.3,
-     "indice": 4.49,
-     "recomienda": 100,
-     "muestraPequena": true
+     "n": 47,
+     "p1": 91.5,
+     "p2": 91.5,
+     "p3": 91.5,
+     "indice": 4.53,
+     "recomienda": 97.9,
+     "muestraPequena": false
     },
     {
      "tipologia": "Territorial SISSU - ICI",
-     "n": 13,
-     "p1": 92.3,
-     "p2": 84.6,
-     "p3": 92.3,
-     "indice": 4.38,
-     "recomienda": 92.3,
+     "n": 30,
+     "p1": 90,
+     "p2": 86.7,
+     "p3": 90,
+     "indice": 4.36,
+     "recomienda": 96.7,
+     "muestraPequena": false
+    },
+    {
+     "tipologia": "Dinamizadas por estudiantes",
+     "n": 18,
+     "p1": 88.9,
+     "p2": 88.9,
+     "p3": 88.9,
+     "indice": 4.31,
+     "recomienda": 100,
      "muestraPequena": true
     }
    ],
    "gusto": [
     {
      "categoria": "Explicación y claridad",
-     "n": 170
+     "n": 273
     },
     {
      "categoria": "Docente / tutor",
-     "n": 100
+     "n": 167
     },
     {
      "categoria": "Aprendizaje y conocimientos nuevos",
-     "n": 91
+     "n": 129
     },
     {
      "categoria": "Interacción y participación",
-     "n": 66
+     "n": 115
     },
     {
      "categoria": "Dinámica y actividades",
-     "n": 52
+     "n": 88
     },
     {
      "categoria": "Valoración general positiva",
-     "n": 32
+     "n": 58
     },
     {
      "categoria": "Resolución de dudas y acompañamiento",
-     "n": 17
+     "n": 26
     },
     {
      "categoria": "Recursos y material",
-     "n": 3
+     "n": 7
     },
     {
      "categoria": "Organización, puntualidad y flexibilidad",
-     "n": 1
+     "n": 4
     }
    ],
    "mejorar": [
     {
      "categoria": "Ninguna sugerencia / todo bien",
-     "n": 346
+     "n": 554
     },
     {
      "categoria": "Interacción y participación",
-     "n": 71
+     "n": 111
     },
     {
      "categoria": "Horarios y programación",
-     "n": 41
+     "n": 56
     },
     {
      "categoria": "Conectividad, plataforma y aspectos técnicos",
-     "n": 33
+     "n": 49
     },
     {
      "categoria": "Duración y tiempo de las sesiones",
-     "n": 24
+     "n": 39
     },
     {
      "categoria": "Práctica, ejemplos y profundidad de contenidos",
-     "n": 17
+     "n": 34
     },
     {
      "categoria": "Difusión, convocatoria e información",
-     "n": 12
+     "n": 20
     },
     {
      "categoria": "Más sesiones / frecuencia",
-     "n": 9
+     "n": 12
+    },
+    {
+     "categoria": "Grabaciones y material de apoyo",
+     "n": 6
     }
    ]
   }
