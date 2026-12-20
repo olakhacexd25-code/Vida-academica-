@@ -666,9 +666,19 @@
   #tutoriales .section-sub { color: rgba(255,255,255,0.55); }
 
   .tutorials-single {
-    max-width: 720px;
+    max-width: 1100px;
     margin: 0 auto;
   }
+
+  .tutorials-single > .tutorial-main { max-width: 720px; margin: 0 auto; }
+  .tut-fallback { max-width: 720px; margin: 0 auto; }
+  .tut-group-title { color: white; font-size: 20px; font-weight: 800; text-align: center; margin: 44px 0 6px; }
+  .tut-group-note { color: rgba(255,255,255,0.5); font-size: 13px; text-align: center; margin-bottom: 20px; }
+  .tutorials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .tutorials-grid .tutorial-video-wrap video { object-fit: contain; }
+  .tutorials-grid .tutorial-info h3 { font-size: 16px; }
+  .tut-prov { background: rgba(255,255,255,0.08); color: rgba(255,255,255,0.7); }
+  @media (max-width: 900px) { .tutorials-grid { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; } }
 
   .tutorial-main {
     background: rgba(255,255,255,0.04);
@@ -1276,31 +1286,31 @@
       <p class="section-sub">Mantente al día con todo lo que pasa en Vida Académica UNAD.</p>
     </div>
     <div class="news-grid reveal" id="news-grid" aria-live="polite">
-      <a href="https://noticias.unad.edu.co/index.php/noticias-unad/laboratorio-de-metrologia-de-la-unad-recibio-acreditacion-nacional-por-su-competencia-tecnica" target="_blank" rel="noopener" class="news-card">
-        <div class="news-img news-img-featured" style="background:linear-gradient(180deg, rgba(0,26,60,.05) 0%, rgba(0,26,60,.55) 100%), url('/api/noticias/img?u=https%3A%2F%2Fnoticias.unad.edu.co%2Fimages%2F2026%2FPortada-noticia-laboratorio-metrologia.jpg') center/cover no-repeat;">
+      <a href="https://noticias.unad.edu.co/index.php/noticias-unad/la-unad-transforma-la-lectura-de-la-voragine-en-una-experiencia-de-arte-y-tecnologia" target="_blank" rel="noopener" class="news-card">
+        <div class="news-img news-img-featured" style="background:linear-gradient(180deg, rgba(0,26,60,.05) 0%, rgba(0,26,60,.55) 100%), url('/api/noticias/img?u=https%3A%2F%2Fnoticias.unad.edu.co%2Fimages%2F2026%2Fportada-proyecto-la-voragine.jpg') center/cover no-repeat;">
+          <span class="news-tag-pill" style="position:relative;z-index:1;">Cultura</span>
+        </div>
+        <div class="news-body">
+          <h3 class="news-title">La UNAD transforma la lectura de 'La vorágine' en una experiencia de arte y tecnología</h3>
+          <p class="news-meta">18 de diciembre de 2026</p>
+        </div>
+      </a>
+      <a href="https://noticias.unad.edu.co/index.php/noticias-unad/la-unad-y-la-universidad-rey-juan-carlos-de-espana-abren-inscripciones-para-maestrias-oficiales-con-40-de-descuento" target="_blank" rel="noopener" class="news-card">
+        <div class="news-img" style="background:linear-gradient(180deg, rgba(0,26,60,.05) 0%, rgba(0,26,60,.55) 100%), url('/api/noticias/img?u=https%3A%2F%2Fnoticias.unad.edu.co%2Fimages%2F2026%2Fportada-unad-urjc.jpg') center/cover no-repeat;">
+          <span class="news-tag-pill" style="position:relative;z-index:1;">Posgrados</span>
+        </div>
+        <div class="news-body">
+          <h3 class="news-title">La UNAD y la Universidad Rey Juan Carlos abren inscripciones para maestrías oficiales con 40 % de descuento</h3>
+          <p class="news-meta">18 de diciembre de 2026</p>
+        </div>
+      </a>
+      <a href="https://noticias.unad.edu.co/index.php/noticias-unad/la-unad-adopta-su-politica-de-inclusion-multidimensional-para-fortalecer-la-equidad-en-todos-sus-territorios" target="_blank" rel="noopener" class="news-card">
+        <div class="news-img" style="background:linear-gradient(180deg, rgba(0,26,60,.05) 0%, rgba(0,26,60,.55) 100%), url('/api/noticias/img?u=https%3A%2F%2Fnoticias.unad.edu.co%2Fimages%2F2026%2FPortada-noticia-politica-inclusion.jpg') center/cover no-repeat;">
           <span class="news-tag-pill" style="position:relative;z-index:1;">Institucional</span>
         </div>
         <div class="news-body">
-          <h3 class="news-title">Laboratorio de Metrología de la UNAD recibió acreditación nacional por su competencia técnica</h3>
-          <p class="news-meta">28 de noviembre de 2026</p>
-        </div>
-      </a>
-      <a href="https://noticias.unad.edu.co/index.php/noticias-unad/bogota-y-la-unad-seran-sede-del-ix-encuentro-latinoamericano-de-incubadoras-en-2027" target="_blank" rel="noopener" class="news-card">
-        <div class="news-img" style="background:linear-gradient(180deg, rgba(0,26,60,.05) 0%, rgba(0,26,60,.55) 100%), url('/api/noticias/img?u=https%3A%2F%2Fnoticias.unad.edu.co%2Fimages%2F2026%2FVIEM%2Finnculat%202027.jpg') center/cover no-repeat;">
-          <span class="news-tag-pill" style="position:relative;z-index:1;">Eventos</span>
-        </div>
-        <div class="news-body">
-          <h3 class="news-title">Bogotá y la UNAD serán sede del IX Encuentro Latinoamericano de Incubadoras en 2027</h3>
-          <p class="news-meta">27 de noviembre de 2026</p>
-        </div>
-      </a>
-      <a href="https://noticias.unad.edu.co/index.php/noticias-unad/81-iniciativas-y-38-aliados-se-unieron-en-los-premios-uniendo-distancias-tv" target="_blank" rel="noopener" class="news-card">
-        <div class="news-img" style="background:linear-gradient(180deg, rgba(0,26,60,.05) 0%, rgba(0,26,60,.55) 100%), url('/api/noticias/img?u=https%3A%2F%2Fnoticias.unad.edu.co%2Fimages%2F2026%2FPortada-noticia-premios.jpg') center/cover no-repeat;">
-          <span class="news-tag-pill" style="position:relative;z-index:1;">Eventos</span>
-        </div>
-        <div class="news-body">
-          <h3 class="news-title">81 iniciativas y 38 aliados se unieron en los Premios Uniendo Distancias TV</h3>
-          <p class="news-meta">26 de noviembre de 2026</p>
+          <h3 class="news-title">La UNAD adopta su Política de Inclusión Multidimensional para fortalecer la equidad en todos sus territorios</h3>
+          <p class="news-meta">18 de diciembre de 2026</p>
         </div>
       </a>
     </div>
@@ -1484,6 +1494,48 @@
           <span class="tutorial-badge">▶ Tutorial</span>
           <h3>Inscripción a CIPAS</h3>
           <p>Aprende cómo completar tu inscripción a las Comunidades de Interacción y Participación Académica y Social (CIPAS) desde el campus virtual paso a paso.</p>
+        </div>
+      </div>
+
+
+      <h3 class="tut-group-title">Tutoriales por tipología de CIPAS</h3>
+      <p class="tut-group-note">Narración provisional con voz generada; pronto tendrán la voz del equipo de Vida Académica.</p>
+      <div class="tutorials-grid">
+        <div class="tutorial-main">
+          <div class="tutorial-video-wrap">
+            <video controls preload="none" playsinline poster="videos/tutorial-primera-matricula.jpg" title="Tutorial: CIPAS de Primera Matrícula">
+              <source src="videos/tutorial-primera-matricula.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="tutorial-info">
+            <span class="tutorial-badge">▶ Tutorial</span> <span class="tutorial-badge tut-prov">Voz provisional</span>
+            <h3>CIPAS de Primera Matrícula</h3>
+            <p>Si eres estudiante nuevo: cómo funcionan la sesión principal y su réplica en Teams, cómo inscribirte desde Mis cursos virtuales y cómo confirmar tu asistencia.</p>
+          </div>
+        </div>
+        <div class="tutorial-main">
+          <div class="tutorial-video-wrap">
+            <video controls preload="none" playsinline poster="videos/tutorial-complejidad-h-mediador.jpg" title="Tutorial: CIPAS de Complejidad y H-Mediador">
+              <source src="videos/tutorial-complejidad-h-mediador.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="tutorial-info">
+            <span class="tutorial-badge">▶ Tutorial</span> <span class="tutorial-badge tut-prov">Voz provisional</span>
+            <h3>CIPAS de Complejidad y <span style="white-space:nowrap">H-Mediador</span></h3>
+            <p>Las dos rutas para pedir apoyo en un curso difícil: desde el aviso de tu curso o desde la Oferta de CIPAS con el botón «Me Interesa».</p>
+          </div>
+        </div>
+        <div class="tutorial-main">
+          <div class="tutorial-video-wrap">
+            <video controls preload="none" playsinline poster="videos/tutorial-h-estudiante.jpg" title="Tutorial: Crea y dinamiza tu CIPAS (H-Estudiante)">
+              <source src="videos/tutorial-h-estudiante.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="tutorial-info">
+            <span class="tutorial-badge">▶ Tutorial</span> <span class="tutorial-badge tut-prov">Voz provisional</span>
+            <h3>Crea y dinamiza tu CIPAS <span style="white-space:nowrap">(H-Estudiante)</span></h3>
+            <p>La ruta para que tú y tus compañeros propongan su propia CIPAS, la oferten con un docente en el SII y la dirijan.</p>
+          </div>
         </div>
       </div>
 
